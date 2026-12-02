@@ -3,4 +3,6 @@ numpy==1.26.4
 opencv-python==4.10.0.84
 
 # Só no PC. Na Pi (aarch64) o pip pula esta linha.
-ultralytics ; platform_machine != "aarch64"
+# ultralytics = a mais nova entre as usadas no treino
+# (signs.pt: 8.4.121, tl.pt: 8.4.201)
+ultralytics==8.4.201 ; platform_machine != "aarch64"

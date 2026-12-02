@@ -1,0 +1,33 @@
+description: Ultralytics YOLO11n model trained on /content/robocar-dataset-C-2/data.yaml
+author: Ultralytics
+date: "2026-11-05T00:20:10.447141+00:00"
+version: "8.4.202"
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+head: Detect
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: R-25a_esquerda
+  1: R-25b_direita
+  2: R-26_frente
+  3: R-3_sentido-proibido
+  4: R-4a_proibido-esquerda
+  5: R-4b_proibido-direita
+args:
+  data: /tmp/tmph232z31s/calib/data.yaml
+  name: hailo8l
+  fraction: 1.0
+  conf: null
+  iou: 0.7
+  quantize: 8
+  simplify: true
+channels: 3
+end2end: false
+hailo_arch: hailo8l
+nms: true
+semantic_baked: false
