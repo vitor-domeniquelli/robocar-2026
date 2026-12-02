@@ -1,0 +1,6 @@
+# Comum a PC e Pi. As versões seguem a Pi: numpy 2 quebra o HailoRT.
+numpy==1.26.4
+opencv-python==4.10.0.84
+
+# Só no PC. Na Pi (aarch64) o pip pula esta linha.
+ultralytics ; platform_machine != "aarch64"
