@@ -3,7 +3,7 @@
 # Os valores iniciais vêm do simulador; calibrar no robô real.
 
 modelos:
-  placas: models/signs/signs_yolo11n_hailo8l                       # .pt ou pasta do Hailo
+  placas: models/signs/signs_yolo11n_hailo_model                       # .pt ou pasta do Hailo
   semaforo: models/traffic_light/traffic_light_yolo11n_hailo_model
   conf: 0.7
   imgsz: 640
@@ -22,7 +22,28 @@ camera:
 
 carro:
   entre_eixos: 26.0     # cm
-  esterco_max: 30.0     # graus, ângulo máximo das rodas dianteiras
+  esterco_max: 30.0     # graus, ângulo das rodas no limite da direção (medir no robô)
+
+atuacao:                # PCA9685; contagens PWM iguais às mostradas na tela de teste do Marco
+  endereco_pca: 0x40
+  canal_direcao: 0
+  canal_motor: 4
+  direcao_min: 215      # limite observado de um lado (1054 us)
+  direcao_neutro: 307   # rodas retas (1500 us)
+  direcao_max: 395      # limite observado do outro lado (1932 us)
+  inverter_direcao: false   # se mandar "esquerda" e as rodas forem para a direita, trocar para true
+  motor_neutro: 307     # parado (1500 us)
+  motor_max: 358        # teto de segurança, nunca ultrapassado (1750 us)
+  watchdog: 0.3         # s sem novo comando -> neutro (a PCA mantém o último PWM se o programa travar)
+
+velocidade:             # motor comandado pela contagem PWM; o carro só arranca a partir de 327
+  motor_cruzeiro: 330
+  motor_curva: 328
+  cm_s_cruzeiro: 40.0   # estimativa: cronometrar o carro andando 2 m com motor_cruzeiro
+  cm_s_curva: 30.0      # idem, com motor_curva
+
+giroscopio:
+  fonte: realsense      # realsense (IMU da D435i), bno055 ou modelo (estimado pelo esterço e velocidade)
 
 largada:
   quadros_verde: 3      # quadros seguidos com semaforo_verde para largar
@@ -44,7 +65,6 @@ seguidor:                     # borda direita pelo ponto de fuga + controle Stan
   d_max: 60.0                 # cm, retas mais longe que isso não são a borda da faixa
   psi_max: 35.0               # graus, ângulo máximo plausível entre carro e faixa
   faixa_agrupamento: 4.0      # cm, retas até essa distância da mais próxima entram na média
-  vel_cruzeiro: 40.0          # cm/s
   d_alvo: 20.0                # cm, da câmera até a borda interna da linha da direita
   k_psi: 1.0
   k_d: 2.0                    # 1/s
@@ -52,7 +72,6 @@ seguidor:                     # borda direita pelo ponto de fuga + controle Stan
 
 curva:
   estrategia: manobra         # manobra (encaixe pelas linhas da pista) ou giroscopio
-  vel_curva: 30.0             # cm/s
   largura_rua: 100.0          # cm
   largura_linha: 5.0          # cm
 
