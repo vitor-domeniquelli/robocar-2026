@@ -1,0 +1,81 @@
+# Parâmetros do robô para a competição: ajustar aqui, na pista, sem mexer no código.
+# Unidades: cm, graus e segundos.
+# Os valores iniciais vêm do simulador; calibrar no robô real.
+
+modelos:
+  placas: models/signs/signs_yolo11n_hailo8l                       # .pt ou pasta do Hailo
+  semaforo: models/traffic_light/traffic_light_yolo11n_hailo_model
+  conf: 0.7
+  imgsz: 640
+
+camera:
+  largura: 640
+  altura: 480
+  fps: 30
+  frente: 35.0          # cm à frente do eixo traseiro
+  altura_chao: 20.0     # cm do chão até o centro óptico
+  inclinacao: 10.0      # graus para baixo, em relação à horizontal
+  fx: 615.0             # intrínsecos da RGB: ler com profile.get_intrinsics() no pyrealsense2
+  fy: 615.0
+  cx: 320.0
+  cy: 240.0
+
+carro:
+  entre_eixos: 26.0     # cm
+  esterco_max: 30.0     # graus, ângulo máximo das rodas dianteiras
+
+largada:
+  quadros_verde: 3      # quadros seguidos com semaforo_verde para largar
+
+placas:
+  quadros_confirmacao: 3      # quadros seguidos com a mesma placa para aceitá-la
+  ignorar_apos_curva: 3.0     # s sem aceitar placas depois de terminar uma curva
+  acoes:                      # o que cada placa manda fazer: esquerda, direita ou reto
+    R-25a_esquerda: esquerda
+    R-25b_direita: direita
+    R-26_frente: reto
+    R-3_sentido-proibido: direita     # convenção: proibido seguir em frente -> vira à direita
+    R-4a_proibido-esquerda: reto
+    R-4b_proibido-direita: reto
+
+seguidor:                     # borda direita pelo ponto de fuga + controle Stanley
+  limiar_branco: 180          # nível de cinza mínimo da tinta branca
+  margem_horizonte: 15        # px abaixo do horizonte ignorados
+  d_max: 60.0                 # cm, retas mais longe que isso não são a borda da faixa
+  psi_max: 35.0               # graus, ângulo máximo plausível entre carro e faixa
+  faixa_agrupamento: 4.0      # cm, retas até essa distância da mais próxima entram na média
+  vel_cruzeiro: 40.0          # cm/s
+  d_alvo: 20.0                # cm, da câmera até a borda interna da linha da direita
+  k_psi: 1.0
+  k_d: 2.0                    # 1/s
+  v_suave: 10.0               # cm/s, evita ganho infinito em baixa velocidade
+
+curva:
+  estrategia: manobra         # manobra (encaixe pelas linhas da pista) ou giroscopio
+  vel_curva: 30.0             # cm/s
+  largura_rua: 100.0          # cm
+  largura_linha: 5.0          # cm
+
+  # Gatilho e aproximação (iguais nas duas estratégias)
+  d_deteccao: 200.0           # cm, a partir daqui uma linha transversal conta para a curva
+  meia_faixa_busca: 8         # px para cada lado da coluna de busca
+  gap_saida_direita: 70.0     # cm, sem placa: acima disso a rua continua para a direita
+  psi_alinhado: 5.0           # graus, só procura a linha com o carro alinhado com a borda
+
+  # Estratégia manobra
+  r_nominal: 65.0             # cm, raio planejado da curva
+  angulo_tolerancia_ref: 25.0 # graus, desvio máximo entre um segmento e a direção esperada
+  salto_max_ref: 15.0         # cm, diferença máxima entre a referência medida e a prevista
+  psi_fim: 8.0                # graus, alinhado com a referência: fim da manobra
+  giro_min_fim: 60.0          # graus, giro mínimo antes de aceitar o fim
+  giro_max: 110.0             # graus, segurança: encerra mesmo sem referência
+
+  # Estratégia giroscopio
+  esterco_giroscopio: 25.0    # graus, esterço fixo durante a curva
+  giro_alvo: 90.0             # graus
+  tempo_max: 5.0              # s, segurança: encerra a curva mesmo sem atingir o giro
+
+reaquisicao:
+  psi_tolerancia: 20.0        # graus
+  d_max: 45.0                 # cm
+  quadros_estaveis: 5
