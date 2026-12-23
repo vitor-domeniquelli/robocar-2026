@@ -1,0 +1,9 @@
+[Unit]
+Description=SignUrbNav - recuperar Wi-Fi quando desconectado
+After=NetworkManager.service
+Wants=NetworkManager.service
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/default/signurbnav-network-recover
+ExecStart=/usr/local/sbin/signurbnav-network-recover

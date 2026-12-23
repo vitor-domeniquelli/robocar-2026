@@ -1,0 +1,14 @@
+{
+  "hef_sha256": "db34db25f866e333149646deb27900e67ef9666ebea04f31d95db95ca0456513",
+  "pt_sha256": "49a395e56dd2c55e7c2c091a45fa19cb54a7086326da663e6f81522c99dc15cb",
+  "names": {
+    "0": "R-25a_esquerda",
+    "1": "R-25b_direita",
+    "2": "R-26_frente",
+    "3": "R-3_sentido-proibido",
+    "4": "R-4a_proibido-esquerda",
+    "5": "R-4b_proibido-direita"
+  },
+  "origem": "C:\\Users\\marxuco\\Downloads\\signs_yolo11n_hailo8.hef",
+  "metadata_origin": "names extraidos passivamente de PT acompanhante de mesmo nome; sem manifesto de conversao HEF/PT fornecido"
+}

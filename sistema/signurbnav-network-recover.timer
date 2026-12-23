@@ -1,0 +1,11 @@
+[Unit]
+Description=SignUrbNav - verificar recuperação do Wi-Fi
+
+[Timer]
+OnBootSec=20s
+OnUnitActiveSec=15s
+AccuracySec=2s
+Unit=signurbnav-network-recover.service
+
+[Install]
+WantedBy=timers.target

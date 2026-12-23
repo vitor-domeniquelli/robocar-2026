@@ -1,0 +1,6 @@
+# Simulacao local em Windows/Linux. Tkinter acompanha o Python oficial Windows;
+# em Debian/Ubuntu instale python3-tk pelo gerenciador do sistema.
+numpy
+Pillow
+# Gravacao/replay de video dos programas de camera:
+av

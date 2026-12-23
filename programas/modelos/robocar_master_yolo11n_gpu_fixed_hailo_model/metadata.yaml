@@ -1,0 +1,36 @@
+description: Ultralytics YOLO11n model trained on /train/cache/dataset/data.yaml
+author: Ultralytics
+date: "2026-11-07T08:39:06.455125-03:00"
+version: "8.4.203"
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+head: Detect
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: R-25a_esquerda
+  1: R-25b_direita
+  2: R-26_frente
+  3: R-3_sentido-proibido
+  4: R-4a_proibido-esquerda
+  5: R-4b_proibido-direita
+  6: semaforo_amarelo
+  7: semaforo_verde
+  8: semaforo_vermelho
+args:
+  data: /home/alesana/Desktop/pt_onnx_hef/calibration/dataset.yaml
+  name: hailo8l
+  fraction: 1.0
+  conf: null
+  iou: 0.7
+  quantize: 8
+  simplify: true
+channels: 3
+end2end: false
+hailo_arch: hailo8l
+nms: true
+semantic_baked: false

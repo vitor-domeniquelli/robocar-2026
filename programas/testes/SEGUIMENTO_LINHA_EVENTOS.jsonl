@@ -1,0 +1,170 @@
+{"dados": {"permitir_atuacao": false, "simular": true}, "evento": "aplicacao_aberta", "schema": 1, "timestamp": "2026-11-19T13:47:44.454-03:00"}
+{"dados": {"permitir_atuacao": false, "simular": true}, "evento": "aplicacao_aberta", "schema": 1, "timestamp": "2026-11-19T13:48:00.922-03:00"}
+{"dados": {}, "evento": "aplicacao_fechada", "schema": 1, "timestamp": "2026-11-19T13:48:00.930-03:00"}
+{"dados": {"permitir_atuacao": false, "simular": false}, "evento": "aplicacao_aberta", "schema": 1, "timestamp": "2026-11-19T14:17:44.158-03:00"}
+{"dados": {"simular": false}, "evento": "camera_solicitada", "schema": 1, "timestamp": "2026-11-19T14:17:46.942-03:00"}
+{"dados": {}, "evento": "aplicacao_fechada", "schema": 1, "timestamp": "2026-11-19T14:18:10.694-03:00"}
+{"dados": {"permitir_atuacao": true, "simular": false}, "evento": "aplicacao_aberta", "schema": 1, "timestamp": "2026-11-30T13:22:10.257-03:00"}
+{"dados": {"simular": false}, "evento": "camera_solicitada", "schema": 1, "timestamp": "2026-11-30T13:22:13.742-03:00"}
+{"dados": {"permitir_atuacao": true, "simular": false}, "evento": "aplicacao_aberta", "schema": 1, "timestamp": "2026-12-01T11:53:29.410-03:00"}
+{"dados": {"simular": false}, "evento": "camera_solicitada", "schema": 1, "timestamp": "2026-12-01T11:53:30.860-03:00"}
+{"dados": {"duracao_s": 2.0}, "evento": "armamento_neutro_iniciado", "schema": 1, "timestamp": "2026-12-01T11:53:41.206-03:00"}
+{"dados": {}, "evento": "movimento_armado", "schema": 1, "timestamp": "2026-12-01T11:53:43.211-03:00"}
+{"dados": {"motivo": "fechamento do programa"}, "evento": "movimento_parado", "schema": 1, "timestamp": "2026-12-01T11:53:50.137-03:00"}
+{"dados": {}, "evento": "aplicacao_fechada", "schema": 1, "timestamp": "2026-12-01T11:53:50.144-03:00"}
+{"dados": {"permitir_atuacao": true, "simular": false}, "evento": "aplicacao_aberta", "schema": 1, "timestamp": "2026-12-01T11:54:02.578-03:00"}
+{"dados": {"simular": false}, "evento": "camera_solicitada", "schema": 1, "timestamp": "2026-12-01T11:54:05.132-03:00"}
+{"dados": {"duracao_s": 2.0}, "evento": "armamento_neutro_iniciado", "schema": 1, "timestamp": "2026-12-01T11:54:11.917-03:00"}
+{"dados": {}, "evento": "movimento_armado", "schema": 1, "timestamp": "2026-12-01T11:54:13.932-03:00"}
+{"dados": {"motivo": "fechamento do programa"}, "evento": "movimento_parado", "schema": 1, "timestamp": "2026-12-01T11:54:20.651-03:00"}
+{"dados": {}, "evento": "aplicacao_fechada", "schema": 1, "timestamp": "2026-12-01T11:54:20.655-03:00"}
+{"dados": {"permitir_atuacao": true, "simular": false}, "evento": "aplicacao_aberta", "schema": 1, "timestamp": "2026-12-01T14:17:56.225-03:00"}
+{"dados": {"simular": false}, "evento": "camera_solicitada", "schema": 1, "timestamp": "2026-12-01T14:17:57.658-03:00"}
+{"dados": {}, "evento": "aplicacao_fechada", "schema": 1, "timestamp": "2026-12-01T14:18:03.042-03:00"}
+{"dados": {"permitir_atuacao": true, "simular": false}, "evento": "aplicacao_aberta", "schema": 1, "timestamp": "2026-12-01T14:33:29.011-03:00"}
+{"dados": {"simular": false}, "evento": "camera_solicitada", "schema": 1, "timestamp": "2026-12-01T14:33:30.129-03:00"}
+{"dados": {"permitir_atuacao": true, "simular": false}, "evento": "aplicacao_aberta", "schema": 1, "timestamp": "2026-12-01T14:32:23.536-03:00"}
+{"dados": {"simular": false}, "evento": "camera_solicitada", "schema": 1, "timestamp": "2026-12-01T14:32:24.836-03:00"}
+{"dados": {"duracao_s": 2.0}, "evento": "armamento_neutro_iniciado", "schema": 1, "timestamp": "2026-12-01T14:33:12.113-03:00"}
+{"dados": {}, "evento": "movimento_armado", "schema": 1, "timestamp": "2026-12-01T14:33:14.122-03:00"}
+{"dados": {"motivo": "borda perdida"}, "evento": "movimento_parado", "schema": 1, "timestamp": "2026-12-01T14:33:15.248-03:00"}
+{"dados": {"duracao_s": 2.0}, "evento": "armamento_neutro_iniciado", "schema": 1, "timestamp": "2026-12-01T14:33:23.689-03:00"}
+{"dados": {}, "evento": "movimento_armado", "schema": 1, "timestamp": "2026-12-01T14:33:25.713-03:00"}
+{"dados": {"motivo": "confianca insuficiente"}, "evento": "movimento_parado", "schema": 1, "timestamp": "2026-12-01T14:33:26.737-03:00"}
+{"dados": {}, "evento": "aplicacao_fechada", "schema": 1, "timestamp": "2026-12-01T14:33:34.027-03:00"}
+{"dados": {"permitir_atuacao": true, "simular": false}, "evento": "aplicacao_aberta", "schema": 1, "timestamp": "2026-12-01T14:33:43.714-03:00"}
+{"dados": {"simular": false}, "evento": "camera_solicitada", "schema": 1, "timestamp": "2026-12-01T14:33:44.775-03:00"}
+{"dados": {}, "evento": "aplicacao_fechada", "schema": 1, "timestamp": "2026-12-01T14:36:34.176-03:00"}
+{"dados": {"permitir_atuacao": true, "simular": false}, "evento": "aplicacao_aberta", "schema": 1, "timestamp": "2026-12-01T14:36:41.293-03:00"}
+{"dados": {"simular": false}, "evento": "camera_solicitada", "schema": 1, "timestamp": "2026-12-01T14:36:43.363-03:00"}
+{"dados": {}, "evento": "aplicacao_fechada", "schema": 1, "timestamp": "2026-12-01T14:41:05.000-03:00"}
+{"dados": {"permitir_atuacao": true, "simular": false}, "evento": "aplicacao_aberta", "schema": 1, "timestamp": "2026-12-01T14:41:11.505-03:00"}
+{"dados": {"simular": false}, "evento": "camera_solicitada", "schema": 1, "timestamp": "2026-12-01T14:41:15.407-03:00"}
+{"dados": {}, "evento": "aplicacao_fechada", "schema": 1, "timestamp": "2026-12-01T16:00:03.316-03:00"}
+{"dados": {"permitir_atuacao": true, "simular": false}, "evento": "aplicacao_aberta", "schema": 1, "timestamp": "2026-12-01T16:00:10.792-03:00"}
+{"dados": {"simular": false}, "evento": "camera_solicitada", "schema": 1, "timestamp": "2026-12-01T16:00:12.296-03:00"}
+{"dados": {"duracao_s": 2.0}, "evento": "armamento_neutro_iniciado", "schema": 1, "timestamp": "2026-12-01T16:00:19.634-03:00"}
+{"dados": {}, "evento": "movimento_armado", "schema": 1, "timestamp": "2026-12-01T16:00:21.693-03:00"}
+{"dados": {"limite_s": 0.8, "motivo": "confianca insuficiente", "ultimo_ey_m": -0.78802, "ultimo_pulso_us": 1606}, "evento": "recuperacao_iniciada", "schema": 1, "timestamp": "2026-12-01T16:00:23.130-03:00"}
+{"dados": {"duracao_s": 1.084}, "evento": "linha_reencontrada", "schema": 1, "timestamp": "2026-12-01T16:00:24.214-03:00"}
+{"dados": {"limite_s": 0.8, "motivo": "confianca insuficiente", "ultimo_ey_m": 0.04314, "ultimo_pulso_us": 1328}, "evento": "recuperacao_iniciada", "schema": 1, "timestamp": "2026-12-01T16:00:29.280-03:00"}
+{"dados": {"duracao_s": 0.897}, "evento": "linha_reencontrada", "schema": 1, "timestamp": "2026-12-01T16:00:30.178-03:00"}
+{"dados": {"motivo": "fechamento do programa"}, "evento": "movimento_parado", "schema": 1, "timestamp": "2026-12-01T16:00:32.436-03:00"}
+{"dados": {}, "evento": "aplicacao_fechada", "schema": 1, "timestamp": "2026-12-01T16:00:32.440-03:00"}
+{"dados": {"permitir_atuacao": true, "simular": false}, "evento": "aplicacao_aberta", "schema": 1, "timestamp": "2026-12-01T16:00:40.436-03:00"}
+{"dados": {"simular": false}, "evento": "camera_solicitada", "schema": 1, "timestamp": "2026-12-01T16:00:42.208-03:00"}
+{"dados": {"duracao_s": 2.0}, "evento": "armamento_neutro_iniciado", "schema": 1, "timestamp": "2026-12-01T16:00:48.309-03:00"}
+{"dados": {}, "evento": "movimento_armado", "schema": 1, "timestamp": "2026-12-01T16:00:50.336-03:00"}
+{"dados": {"limite_s": 0.8, "motivo": "confianca insuficiente", "ultimo_ey_m": 0.03442, "ultimo_pulso_us": 1380}, "evento": "recuperacao_iniciada", "schema": 1, "timestamp": "2026-12-01T16:00:51.862-03:00"}
+{"dados": {"duracao_s": 0.874}, "evento": "linha_reencontrada", "schema": 1, "timestamp": "2026-12-01T16:00:52.736-03:00"}
+{"dados": {"motivo": "fechamento do programa"}, "evento": "movimento_parado", "schema": 1, "timestamp": "2026-12-01T16:00:53.886-03:00"}
+{"dados": {}, "evento": "aplicacao_fechada", "schema": 1, "timestamp": "2026-12-01T16:00:53.890-03:00"}
+{"dados": {"permitir_atuacao": true, "simular": false}, "evento": "aplicacao_aberta", "schema": 1, "timestamp": "2026-12-01T16:37:29.135-03:00"}
+{"dados": {"simular": false}, "evento": "camera_solicitada", "schema": 1, "timestamp": "2026-12-01T16:37:30.176-03:00"}
+{"dados": {"duracao_s": 2.0}, "evento": "armamento_neutro_iniciado", "schema": 1, "timestamp": "2026-12-01T16:37:43.341-03:00"}
+{"dados": {}, "evento": "movimento_armado", "schema": 1, "timestamp": "2026-12-01T16:37:45.349-03:00"}
+{"dados": {"confianca": 0.894, "curvatura": 0.6147, "ephi_deg": -63.99, "ey_m": 0.19275, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:37:45.438-03:00"}
+{"dados": {"confianca": 0.894, "curvatura": 0.6146, "ephi_deg": -63.99, "ey_m": 0.19279, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:37:45.973-03:00"}
+{"dados": {"confianca": 0.892, "curvatura": 0.6185, "ephi_deg": -63.93, "ey_m": 0.19235, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:37:46.514-03:00"}
+{"dados": {"confianca": 0.892, "curvatura": 0.6135, "ephi_deg": -64.07, "ey_m": 0.19364, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:37:47.049-03:00"}
+{"dados": {"confianca": 0.892, "curvatura": 0.6134, "ephi_deg": -64.08, "ey_m": 0.19361, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:37:47.589-03:00"}
+{"dados": {"confianca": 0.892, "curvatura": 0.6132, "ephi_deg": -64.08, "ey_m": 0.1937, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:37:48.123-03:00"}
+{"dados": {"confianca": 0.892, "curvatura": 0.6138, "ephi_deg": -64.07, "ey_m": 0.19351, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:37:48.666-03:00"}
+{"dados": {"confianca": 0.892, "curvatura": 0.6138, "ephi_deg": -64.07, "ey_m": 0.19349, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:37:49.224-03:00"}
+{"dados": {"confianca": 0.89, "curvatura": 0.6142, "ephi_deg": -64.06, "ey_m": 0.19375, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:37:49.764-03:00"}
+{"dados": {"confianca": 0.892, "curvatura": 0.6141, "ephi_deg": -64.06, "ey_m": 0.19377, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:37:50.303-03:00"}
+{"dados": {"confianca": 0.89, "curvatura": 0.6142, "ephi_deg": -64.06, "ey_m": 0.19374, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:37:50.841-03:00"}
+{"dados": {"confianca": 0.89, "curvatura": 0.614, "ephi_deg": -64.06, "ey_m": 0.19381, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:37:51.384-03:00"}
+{"dados": {"confianca": 0.892, "curvatura": 0.614, "ephi_deg": -64.06, "ey_m": 0.19379, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:37:51.921-03:00"}
+{"dados": {"motivo": "parada solicitada"}, "evento": "movimento_parado", "schema": 1, "timestamp": "2026-12-01T16:37:52.365-03:00"}
+{"dados": {"duracao_s": 2.0}, "evento": "armamento_neutro_iniciado", "schema": 1, "timestamp": "2026-12-01T16:37:56.599-03:00"}
+{"dados": {}, "evento": "movimento_armado", "schema": 1, "timestamp": "2026-12-01T16:37:58.655-03:00"}
+{"dados": {"confianca": 0.979, "curvatura": 0.4484, "ephi_deg": -68.84, "ey_m": 0.19674, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:37:58.763-03:00"}
+{"dados": {"confianca": 0.892, "curvatura": -0.259, "ephi_deg": 69.41, "ey_m": -0.56323, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:37:59.297-03:00"}
+{"dados": {"confianca": 0.731, "curvatura": -0.0052, "ephi_deg": -6.72, "ey_m": 0.0287, "pulso_us": 1506, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:37:59.844-03:00"}
+{"dados": {"confianca": 1.0, "curvatura": 0.4756, "ephi_deg": -67.91, "ey_m": 0.207, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:00.389-03:00"}
+{"dados": {"confianca": 0.854, "curvatura": 0.6117, "ephi_deg": -63.71, "ey_m": 0.20027, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:00.927-03:00"}
+{"dados": {"confianca": 0.856, "curvatura": 0.6102, "ephi_deg": -63.75, "ey_m": 0.20034, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:01.465-03:00"}
+{"dados": {"confianca": 0.856, "curvatura": 0.6102, "ephi_deg": -63.75, "ey_m": 0.20031, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:02.003-03:00"}
+{"dados": {"confianca": 0.856, "curvatura": 0.6099, "ephi_deg": -63.76, "ey_m": 0.2004, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:02.536-03:00"}
+{"dados": {"motivo": "parada solicitada"}, "evento": "movimento_parado", "schema": 1, "timestamp": "2026-12-01T16:38:02.663-03:00"}
+{"dados": {"duracao_s": 2.0}, "evento": "armamento_neutro_iniciado", "schema": 1, "timestamp": "2026-12-01T16:38:06.057-03:00"}
+{"dados": {}, "evento": "movimento_armado", "schema": 1, "timestamp": "2026-12-01T16:38:08.102-03:00"}
+{"dados": {"confianca": 0.629, "curvatura": 0.0847, "ephi_deg": -5.06, "ey_m": 0.00364, "pulso_us": 1599, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:08.206-03:00"}
+{"dados": {"confianca": 0.956, "curvatura": 0.5534, "ephi_deg": -67.24, "ey_m": 0.13323, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:08.738-03:00"}
+{"dados": {"confianca": 0.975, "curvatura": 0.4478, "ephi_deg": -68.88, "ey_m": 0.20022, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:09.278-03:00"}
+{"dados": {"confianca": 0.977, "curvatura": 0.4468, "ephi_deg": -68.88, "ey_m": 0.20066, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:09.835-03:00"}
+{"dados": {"confianca": 0.977, "curvatura": 0.4469, "ephi_deg": -68.88, "ey_m": 0.20066, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:10.378-03:00"}
+{"dados": {"confianca": 0.871, "curvatura": 0.3755, "ephi_deg": -70.82, "ey_m": 0.21496, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:10.935-03:00"}
+{"dados": {"confianca": 0.633, "curvatura": 0.918, "ephi_deg": -61.04, "ey_m": 0.01488, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:11.453-03:00"}
+{"dados": {"confianca": 0.631, "curvatura": -0.0956, "ephi_deg": -17.94, "ey_m": 0.05454, "pulso_us": 1684, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:11.985-03:00"}
+{"dados": {"confianca": 0.719, "curvatura": 0.5419, "ephi_deg": -64.52, "ey_m": 0.24851, "pulso_us": 1861, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:12.508-03:00"}
+{"dados": {"confianca": 0.702, "curvatura": 0.0098, "ephi_deg": -23.08, "ey_m": 0.05025, "pulso_us": 1825, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:13.033-03:00"}
+{"dados": {"confianca": 0.583, "curvatura": 0.0133, "ephi_deg": -23.02, "ey_m": 0.04942, "pulso_us": 1827, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:13.550-03:00"}
+{"dados": {"confianca": 0.569, "curvatura": 0.0485, "ephi_deg": -23.91, "ey_m": 0.05284, "pulso_us": 1826, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:14.068-03:00"}
+{"dados": {"confianca": 0.61, "curvatura": 0.0342, "ephi_deg": -23.55, "ey_m": 0.05144, "pulso_us": 1826, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:14.584-03:00"}
+{"dados": {"confianca": 0.594, "curvatura": 0.0641, "ephi_deg": -24.29, "ey_m": 0.0542, "pulso_us": 1825, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:15.127-03:00"}
+{"dados": {"motivo": "parada solicitada"}, "evento": "movimento_parado", "schema": 1, "timestamp": "2026-12-01T16:38:15.491-03:00"}
+{"dados": {"duracao_s": 2.0}, "evento": "armamento_neutro_iniciado", "schema": 1, "timestamp": "2026-12-01T16:38:25.897-03:00"}
+{"dados": {}, "evento": "movimento_armado", "schema": 1, "timestamp": "2026-12-01T16:38:27.903-03:00"}
+{"dados": {"confianca": 0.887, "curvatura": -0.2608, "ephi_deg": 70.77, "ey_m": -0.55386, "pulso_us": 1869, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:27.990-03:00"}
+{"dados": {"confianca": 0.975, "curvatura": 0.4455, "ephi_deg": -68.94, "ey_m": 0.1997, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:38:28.536-03:00"}
+{"dados": {"motivo": "fechamento do programa"}, "evento": "movimento_parado", "schema": 1, "timestamp": "2026-12-01T16:38:28.544-03:00"}
+{"dados": {}, "evento": "aplicacao_fechada", "schema": 1, "timestamp": "2026-12-01T16:38:28.549-03:00"}
+{"dados": {"permitir_atuacao": true, "simular": false}, "evento": "aplicacao_aberta", "schema": 1, "timestamp": "2026-12-01T16:51:47.912-03:00"}
+{"dados": {"simular": false}, "evento": "camera_solicitada", "schema": 1, "timestamp": "2026-12-01T16:51:49.080-03:00"}
+{"dados": {"duracao_s": 2.0}, "evento": "armamento_neutro_iniciado", "schema": 1, "timestamp": "2026-12-01T16:51:53.949-03:00"}
+{"dados": {}, "evento": "movimento_armado", "schema": 1, "timestamp": "2026-12-01T16:51:55.968-03:00"}
+{"dados": {"confianca": 0.985, "curvatura": 0.4441, "ephi_deg": -68.91, "ey_m": 0.20392, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:51:56.077-03:00"}
+{"dados": {"confianca": 0.988, "curvatura": 0.4445, "ephi_deg": -68.9, "ey_m": 0.20393, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:51:56.639-03:00"}
+{"dados": {"confianca": 0.983, "curvatura": 0.4436, "ephi_deg": -68.89, "ey_m": 0.20536, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:51:57.226-03:00"}
+{"dados": {"confianca": 0.985, "curvatura": 0.4447, "ephi_deg": -68.9, "ey_m": 0.2043, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:51:57.788-03:00"}
+{"dados": {"confianca": 0.985, "curvatura": 0.4415, "ephi_deg": -68.97, "ey_m": 0.20567, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:51:58.357-03:00"}
+{"dados": {"confianca": 0.985, "curvatura": 0.4448, "ephi_deg": -68.89, "ey_m": 0.20413, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:51:58.920-03:00"}
+{"dados": {"motivo": "parada solicitada"}, "evento": "movimento_parado", "schema": 1, "timestamp": "2026-12-01T16:51:59.291-03:00"}
+{"dados": {"duracao_s": 2.0}, "evento": "armamento_neutro_iniciado", "schema": 1, "timestamp": "2026-12-01T16:52:02.662-03:00"}
+{"dados": {}, "evento": "movimento_armado", "schema": 1, "timestamp": "2026-12-01T16:52:04.669-03:00"}
+{"dados": {"motivo": "linha perdida sem rumo anterior"}, "evento": "movimento_parado", "schema": 1, "timestamp": "2026-12-01T16:52:04.762-03:00"}
+{"dados": {"duracao_s": 2.0}, "evento": "armamento_neutro_iniciado", "schema": 1, "timestamp": "2026-12-01T16:52:13.830-03:00"}
+{"dados": {}, "evento": "movimento_armado", "schema": 1, "timestamp": "2026-12-01T16:52:15.882-03:00"}
+{"dados": {"confianca": 0.892, "curvatura": -1.3464, "ephi_deg": 50.65, "ey_m": -0.22315, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:52:15.995-03:00"}
+{"dados": {"confianca": 0.715, "curvatura": -0.9135, "ephi_deg": 44.11, "ey_m": -0.1761, "pulso_us": 1569, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:52:16.562-03:00"}
+{"dados": {"confianca": 0.963, "curvatura": 0.3547, "ephi_deg": -69.52, "ey_m": 0.28961, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:52:17.118-03:00"}
+{"dados": {"confianca": 0.777, "curvatura": 1.0877, "ephi_deg": -52.83, "ey_m": 0.08228, "pulso_us": 1932, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:52:17.678-03:00"}
+{"dados": {"confianca": 0.494, "curvatura": 0.9889, "ephi_deg": -46.05, "ey_m": 0.12773, "pulso_us": 1737, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:52:18.242-03:00"}
+{"dados": {"confianca": 0.579, "curvatura": -0.3742, "ephi_deg": 26.97, "ey_m": -0.1327, "pulso_us": 1637, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:52:18.774-03:00"}
+{"dados": {"confianca": 0.679, "curvatura": 0.0605, "ephi_deg": 19.92, "ey_m": -0.14128, "pulso_us": 1787, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:52:19.323-03:00"}
+{"dados": {"confianca": 0.662, "curvatura": -0.5761, "ephi_deg": 37.85, "ey_m": -0.20585, "pulso_us": 1786, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:52:19.859-03:00"}
+{"dados": {"confianca": 0.683, "curvatura": -0.6742, "ephi_deg": 43.14, "ey_m": -0.22809, "pulso_us": 1785, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:52:20.399-03:00"}
+{"dados": {"confianca": 0.7, "curvatura": 0.6615, "ephi_deg": -59.74, "ey_m": 0.19922, "pulso_us": 1880, "recuperando": false}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T16:52:20.943-03:00"}
+{"dados": {"motivo": "parada solicitada"}, "evento": "movimento_parado", "schema": 1, "timestamp": "2026-12-01T16:52:21.168-03:00"}
+{"dados": {}, "evento": "aplicacao_fechada", "schema": 1, "timestamp": "2026-12-01T17:33:09.598-03:00"}
+{"dados": {"permitir_atuacao": true, "simular": false}, "evento": "aplicacao_aberta", "schema": 1, "timestamp": "2026-12-01T18:00:09.021-03:00"}
+{"dados": {"simular": false}, "evento": "camera_solicitada", "schema": 1, "timestamp": "2026-12-01T18:00:10.121-03:00"}
+{"dados": {"duracao_s": 2.0}, "evento": "armamento_neutro_iniciado", "schema": 1, "timestamp": "2026-12-01T18:00:13.582-03:00"}
+{"dados": {"duracao_s": 0.5, "mensagem": "S: tracao neutra e direcao central; comandos liberados", "tracao_us": 1500}, "evento": "neutro_confirmado_antes_frente", "schema": 1, "timestamp": "2026-12-01T18:00:15.612-03:00"}
+{"dados": {"neutro_confirmado_s": 0.5, "sequencia": "ARMAR->S/PARADO->F"}, "evento": "movimento_armado", "schema": 1, "timestamp": "2026-12-01T18:00:16.158-03:00"}
+{"dados": {"confianca": 0.683, "curvatura": 0.0564, "ephi_deg": -25.02, "ey_m": 0.06455, "pulso_us": 1794, "recuperando": false, "tracao_us": 1598}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T18:00:16.261-03:00"}
+{"dados": {"confianca": 0.554, "curvatura": 0.0677, "ephi_deg": -22.11, "ey_m": 0.0816, "pulso_us": 1609, "recuperando": false, "tracao_us": 1598}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T18:00:16.792-03:00"}
+{"dados": {"limite_s": 0.8, "motivo": "confianca insuficiente", "ultimo_ey_m": 0.0816, "ultimo_pulso_us": 1609}, "evento": "recuperacao_iniciada", "schema": 1, "timestamp": "2026-12-01T18:00:16.893-03:00"}
+{"dados": {"duracao_s": 0.865}, "evento": "recuperacao_timeout", "schema": 1, "timestamp": "2026-12-01T18:00:17.758-03:00"}
+{"dados": {"motivo": "linha nao reencontrada em 0,8 s"}, "evento": "movimento_parado", "schema": 1, "timestamp": "2026-12-01T18:00:17.769-03:00"}
+{"dados": {"duracao_s": 2.0}, "evento": "armamento_neutro_iniciado", "schema": 1, "timestamp": "2026-12-01T18:00:24.001-03:00"}
+{"dados": {"duracao_s": 0.5, "mensagem": "S: tracao neutra e direcao central; comandos liberados", "tracao_us": 1500}, "evento": "neutro_confirmado_antes_frente", "schema": 1, "timestamp": "2026-12-01T18:00:26.053-03:00"}
+{"dados": {"neutro_confirmado_s": 0.5, "sequencia": "ARMAR->S/PARADO->F"}, "evento": "movimento_armado", "schema": 1, "timestamp": "2026-12-01T18:00:26.611-03:00"}
+{"dados": {"confianca": 1.0, "curvatura": 0.446, "ephi_deg": -68.51, "ey_m": 0.21939, "pulso_us": 1932, "recuperando": false, "tracao_us": 1598}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T18:00:26.721-03:00"}
+{"dados": {"confianca": 0.75, "curvatura": -0.0238, "ephi_deg": -22.59, "ey_m": 0.04481, "pulso_us": 1846, "recuperando": false, "tracao_us": 1598}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T18:00:27.272-03:00"}
+{"dados": {"limite_s": 0.8, "motivo": "confianca insuficiente", "ultimo_ey_m": 0.35484, "ultimo_pulso_us": 1593}, "evento": "recuperacao_iniciada", "schema": 1, "timestamp": "2026-12-01T18:00:27.583-03:00"}
+{"dados": {"duracao_s": 0.854}, "evento": "recuperacao_timeout", "schema": 1, "timestamp": "2026-12-01T18:00:28.437-03:00"}
+{"dados": {"motivo": "linha nao reencontrada em 0,8 s"}, "evento": "movimento_parado", "schema": 1, "timestamp": "2026-12-01T18:00:28.443-03:00"}
+{"dados": {"duracao_s": 2.0}, "evento": "armamento_neutro_iniciado", "schema": 1, "timestamp": "2026-12-01T18:00:38.106-03:00"}
+{"dados": {"duracao_s": 0.5, "mensagem": "S: tracao neutra e direcao central; comandos liberados", "tracao_us": 1500}, "evento": "neutro_confirmado_antes_frente", "schema": 1, "timestamp": "2026-12-01T18:00:40.147-03:00"}
+{"dados": {"neutro_confirmado_s": 0.5, "sequencia": "ARMAR->S/PARADO->F"}, "evento": "movimento_armado", "schema": 1, "timestamp": "2026-12-01T18:00:40.690-03:00"}
+{"dados": {"confianca": 1.0, "curvatura": 0.446, "ephi_deg": -67.95, "ey_m": 0.23501, "pulso_us": 1932, "recuperando": false, "tracao_us": 1598}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T18:00:40.801-03:00"}
+{"dados": {"confianca": 0.679, "curvatura": 0.0292, "ephi_deg": -20.21, "ey_m": 0.04902, "pulso_us": 1753, "recuperando": false, "tracao_us": 1598}, "evento": "controle_aplicado", "schema": 1, "timestamp": "2026-12-01T18:00:41.347-03:00"}
+{"dados": {"limite_s": 0.8, "motivo": "confianca insuficiente", "ultimo_ey_m": 0.05708, "ultimo_pulso_us": 1630}, "evento": "recuperacao_iniciada", "schema": 1, "timestamp": "2026-12-01T18:00:41.551-03:00"}
+{"dados": {"duracao_s": 0.861}, "evento": "recuperacao_timeout", "schema": 1, "timestamp": "2026-12-01T18:00:42.412-03:00"}
+{"dados": {"motivo": "linha nao reencontrada em 0,8 s"}, "evento": "movimento_parado", "schema": 1, "timestamp": "2026-12-01T18:00:42.420-03:00"}
+{"dados": {}, "evento": "aplicacao_fechada", "schema": 1, "timestamp": "2026-12-01T18:00:44.585-03:00"}
+{"dados": {"permitir_atuacao": true, "simular": false}, "evento": "aplicacao_aberta", "schema": 1, "timestamp": "2026-12-01T18:14:15.420-03:00"}
+{"dados": {"simular": false}, "evento": "camera_solicitada", "schema": 1, "timestamp": "2026-12-01T18:14:17.002-03:00"}

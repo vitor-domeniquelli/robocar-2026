@@ -1,0 +1,9 @@
+{
+  "confirmada": true,
+  "largura_m": 0.20,
+  "comprimento_m": 0.37,
+  "lidar_desde_frente_m": 0.08,
+  "lidar_desde_esquerda_m": 0.10,
+  "frente_graus": null,
+  "altura_lidar_m": 0.17
+}

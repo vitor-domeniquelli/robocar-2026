@@ -1,0 +1,9 @@
+description: Imported tl_yolo11n; class names from companion PT
+hailo_arch: hailo8
+task: detect
+imgsz: [640, 640]
+nms: true
+names:
+  0: semaforo_vermelho
+  1: semaforo_amarelo
+  2: semaforo_verde

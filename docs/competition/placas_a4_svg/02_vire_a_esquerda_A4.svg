@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+  <title>Virar a esquerda - RoboCar Race Master 2026</title>
+  <desc>Vetorizado diretamente da imagem incorporada na Figura 8 do regulamento. Folha A4; diametro externo 150 mm; imprimir em 100 por cento.</desc>
+  <g id="cor_branca" fill="#ffffff"><rect width="210" height="297"/><circle cx="105" cy="148.5" r="75"/></g>
+  <path id="cor_preta" fill="#000000" fill-rule="evenodd" d="M70.271,124.855 71.010,126.333 94.655,141.480 96.133,141.111 97.241,139.264 94.286,132.244 94.655,131.505 98.719,131.874 103.892,133.352 108.325,135.569 114.236,140.741 117.192,144.805 120.148,152.195 120.517,188.032 133.079,188.032 133.079,152.564 130.123,142.219 128.276,138.525 123.842,132.244 118.300,127.071 111.281,122.638 102.414,119.682 94.655,118.943 94.655,117.466 97.241,111.554 95.764,109.337 92.808,110.076Z"/>
+  <path id="cor_vermelha" fill="#ed1c24" fill-rule="evenodd" d="M105,73.5 A75,75 0 1 1 105,223.5 A75,75 0 1 1 105,73.5Z M105,89.065 A59.435,59.435 0 1 0 105,207.935 A59.435,59.435 0 1 0 105,89.065Z"/>
+</svg>

@@ -1,0 +1,23 @@
+1 - 00:00.000 - START DADO — MOVIMENTO REAL
+2 - 00:00.006 - PREPARANDO BNO / HALL IMOVEL
+3 - 00:00.224 - TRACAO MASTER: degrau +11; PWM 337/4096; 1645.5078125 us nominal
+4 - 00:03.279 - ARMANDO EM NEUTRO — previsto 5.0 s; movimento ainda nao liberado
+5 - 00:08.288 - ARMAMENTO CONCLUIDO
+6 - 00:08.288 - PERCURSO LIBERADO — sem espera pelo verde
+7 - 00:08.314 - DETECTOU PLACA: ESQUERDA — ainda precisa confirmar 3 quadros
+8 - 00:08.318 - POSICAO: fase ANDANDO; total Hall 0.0 cm; giro BNO 0.0 graus; tracao solicitada True
+9 - 00:08.403 - PLACA ACEITA / CONFIRMADA: ESQUERDA
+10 - 00:08.838 - MOVIMENTO DETECTADO PELO HALL — total desde inicio da missao 37.3 cm
+11 - 00:09.068 - PLACA SUMIU — 10 quadros; ESQUERDA
+12 - 00:09.068 - PAUSA ANTES DO AVANCO — ESQUERDA
+13 - 00:09.131 - INICIO DO AVANCO ANTES DA MANOBRA — ESQUERDA
+14 - 00:09.346 - POSICAO: fase AVANCO; total Hall 106.5 cm; giro BNO 0.0 graus; tracao solicitada True
+15 - 00:09.451 - AVANCO ANTES DA CURVA ESQUERDA: configurado 43.0 cm; realizado Hall 46.2 cm; diferenca 3.2 cm
+16 - 00:09.451 - INICIO DA CURVA ESQUERDA
+17 - 00:10.088 - CORTE DA TRACAO NA CURVA ESQUERDA — giro BNO 28.5625 graus; aguardando estabilizacao
+18 - 00:10.379 - POSICAO: fase INERCIA_CURVA; total Hall 271.7 cm; giro BNO 14.5625 graus; tracao solicitada False
+19 - 00:11.110 - COMPETICAO_CURVA_ENCERRADA: Curva nao estabilizou apos corte
+20 - 00:11.110 - CURVA ENCERRADA ESQUERDA: alvo 90.0 graus; realizado BNO 6.875 graus; diferenca -83.12 graus; motivo INERCIA_CURVA
+21 - 00:11.110 - INICIO DA SAIDA — previsto 15.0 cm
+22 - 00:11.317 - AVANCO APOS CURVA — realizado Hall 17.8 cm
+23 - 00:11.379 - SESSAO ENCERRADA — Teste ESQUERDA concluido; Comando de desabilitacao das saidas concluido

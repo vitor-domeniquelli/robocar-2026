@@ -1,0 +1,198 @@
+{
+  "condicoes": {
+    "angulo_graus": 90,
+    "distancia_m": 1,
+    "mm_por_pulso": 17.756828042029266
+  },
+  "ensaios": {
+    "curvas": [
+      {
+        "alvo_graus": 90,
+        "angulo_corte_graus": 82.625,
+        "angulo_final_graus": 89.938,
+        "inercia_graus": 7.312,
+        "lado": "ESQUERDA",
+        "tempo_ate_estavel_s": 1.524
+      },
+      {
+        "alvo_graus": 90,
+        "angulo_corte_graus": 83.438,
+        "angulo_final_graus": 91.25,
+        "inercia_graus": 7.812,
+        "lado": "ESQUERDA",
+        "tempo_ate_estavel_s": 1.478
+      },
+      {
+        "alvo_graus": 90,
+        "angulo_corte_graus": 82.188,
+        "angulo_final_graus": 89.812,
+        "inercia_graus": 7.625,
+        "lado": "ESQUERDA",
+        "tempo_ate_estavel_s": 1.43
+      },
+      {
+        "alvo_graus": 90,
+        "angulo_corte_graus": 78.188,
+        "angulo_final_graus": 90.688,
+        "inercia_graus": 12.5,
+        "lado": "DIREITA",
+        "tempo_ate_estavel_s": 1.651
+      },
+      {
+        "alvo_graus": 90,
+        "angulo_corte_graus": 76.438,
+        "angulo_final_graus": 92.188,
+        "inercia_graus": 15.75,
+        "lado": "DIREITA",
+        "tempo_ate_estavel_s": 1.837
+      },
+      {
+        "alvo_graus": 90,
+        "angulo_corte_graus": 75.125,
+        "angulo_final_graus": 86.625,
+        "inercia_graus": 11.5,
+        "lado": "DIREITA",
+        "tempo_ate_estavel_s": 1.805
+      },
+      {
+        "alvo_graus": 90,
+        "angulo_corte_graus": 79.0,
+        "angulo_final_graus": 90.188,
+        "inercia_graus": 11.188,
+        "lado": "DIREITA",
+        "tempo_ate_estavel_s": 1.683
+      },
+      {
+        "alvo_graus": 90,
+        "angulo_corte_graus": 78.562,
+        "angulo_final_graus": 92.312,
+        "inercia_graus": 13.75,
+        "lado": "DIREITA",
+        "tempo_ate_estavel_s": 1.811
+      }
+    ],
+    "paradas": [
+      {
+        "distancia_m": 1,
+        "inercia_pulsos": 22,
+        "pulsos_corte": 44,
+        "pulsos_finais": 66,
+        "tempo_ate_estavel_s": 2.082,
+        "velocidade_corte_m_s": 0.74
+      },
+      {
+        "distancia_m": 1,
+        "inercia_pulsos": 18,
+        "pulsos_corte": 34,
+        "pulsos_finais": 52,
+        "tempo_ate_estavel_s": 2.057,
+        "velocidade_corte_m_s": 0.6043
+      }
+    ],
+    "retas": [
+      {
+        "amostras": 19,
+        "cruzamentos": 0,
+        "distancia_m": 1,
+        "ganho_us_grau": 4,
+        "max_graus": 1.25,
+        "p95_graus": 1.25,
+        "rms_graus": 0.6063,
+        "score": 0.9188
+      },
+      {
+        "amostras": 20,
+        "cruzamentos": 0,
+        "distancia_m": 1,
+        "ganho_us_grau": 6,
+        "max_graus": 1.6875,
+        "p95_graus": 1.625,
+        "rms_graus": 1.0176,
+        "score": 1.4239
+      },
+      {
+        "amostras": 14,
+        "cruzamentos": 0,
+        "distancia_m": 1,
+        "ganho_us_grau": 8,
+        "max_graus": 2.125,
+        "p95_graus": 2.125,
+        "rms_graus": 1.7447,
+        "score": 2.276
+      },
+      {
+        "amostras": 19,
+        "cruzamentos": 0,
+        "distancia_m": 1,
+        "ganho_us_grau": 8,
+        "max_graus": 2.0,
+        "p95_graus": 2.0,
+        "rms_graus": 1.281,
+        "score": 1.781
+      },
+      {
+        "amostras": 20,
+        "cruzamentos": 0,
+        "distancia_m": 1,
+        "ganho_us_grau": 6,
+        "max_graus": 1.4375,
+        "p95_graus": 1.4375,
+        "rms_graus": 0.8044,
+        "score": 1.1638
+      },
+      {
+        "amostras": 15,
+        "cruzamentos": 0,
+        "distancia_m": 1,
+        "ganho_us_grau": 4,
+        "max_graus": 0.9375,
+        "p95_graus": 0.9375,
+        "rms_graus": 0.5586,
+        "score": 0.7929
+      }
+    ]
+  },
+  "escopo": "calibracao interna Hall+BNO; nao valida distancia real/desvio lateral",
+  "observacao": "",
+  "recomendacoes": {
+    "curvas": {
+      "direita_90": {
+        "graus": 14,
+        "max": 15.75,
+        "mediana": 12.5,
+        "min": 11.188,
+        "status": "PROPOSTO"
+      },
+      "esquerda_90": {
+        "graus": 8,
+        "max": 7.812,
+        "mediana": 7.62,
+        "min": 7.312,
+        "status": "PROPOSTO"
+      }
+    },
+    "ganho_auto_reta": {
+      "distancia_m": 1,
+      "faixa_testada_us_grau": [
+        4,
+        8
+      ],
+      "ganho_us_grau": 4,
+      "scores_medianos": {
+        "4": 0.8558,
+        "6": 1.2938,
+        "8": 2.0285
+      },
+      "status": "PROPOSTO"
+    },
+    "parada_reta": {
+      "faltam": 1,
+      "pulsos": null,
+      "status": "INSUFICIENTE"
+    }
+  },
+  "salvo_em": "2026-12-02T19:38:46-03:00",
+  "schema": 1,
+  "sessao_origem": "0703eb966b9c420b84b62a2e8fdc013f",
+  "status": "PROPOSTO"
+}

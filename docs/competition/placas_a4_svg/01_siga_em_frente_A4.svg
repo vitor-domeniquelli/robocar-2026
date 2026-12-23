@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+  <title>Seguir em frente - RoboCar Race Master 2026</title>
+  <desc>Vetorizado diretamente da imagem incorporada na Figura 8 do regulamento. Folha A4; diametro externo 150 mm; imprimir em 100 por cento.</desc>
+  <g id="cor_branca" fill="#ffffff"><rect width="210" height="297"/><circle cx="105" cy="148.5" r="75"/></g>
+  <path id="cor_preta" fill="#000000" fill-rule="evenodd" d="M104.937,99.941 80.752,139.540 95.915,136.658 96.040,197.435 112.832,197.310 112.832,136.407 129.123,139.791Z"/>
+  <path id="cor_vermelha" fill="#ed1c24" fill-rule="evenodd" d="M105,73.5 A75,75 0 1 1 105,223.5 A75,75 0 1 1 105,73.5Z M105,88.449 A60.051,60.051 0 1 0 105,208.551 A60.051,60.051 0 1 0 105,88.449Z"/>
+</svg>

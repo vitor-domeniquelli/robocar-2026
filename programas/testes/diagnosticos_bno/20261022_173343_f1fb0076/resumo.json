@@ -1,0 +1,42 @@
+{
+  "cause_status": "INCONCLUSIVA — correlacoes nao provam causa",
+  "samples": 99,
+  "read_errors": 0,
+  "SYS_decreases": 0,
+  "SYS_to_zero": 0,
+  "config_changes": 0,
+  "magnetic_flag_samples": 0,
+  "pi_undervoltage_current_flag_samples": 0,
+  "max_read_ms": 20.379047999995237,
+  "baseline": null,
+  "reference_note": "Sem referencia parada",
+  "phases": {
+    "Preparacao / calibracao": {
+      "samples": 99,
+      "sys_counts": {
+        "0": 99
+      },
+      "zero_drops": 0,
+      "mag_min": null,
+      "mag_max": null
+    }
+  },
+  "events": [
+    {
+      "kind": "marca_operador",
+      "t": 2603.516842943,
+      "details": {
+        "stage": "Preparacao / calibracao"
+      }
+    }
+  ],
+  "limits": [
+    "Campo magnetico varia naturalmente com posicao/orientacao; flag nao prova interferencia",
+    "Sem medicao da alimentacao do BNO, corrente do motor ou sinais I2C",
+    "get_throttled mede flags da Pi, nao a tensao do BNO; bit16 e historico desde boot",
+    "Fase/estado da tracao sao declarados pelo operador, nao medidos",
+    "Nao foram lidos/escritos offsets: nao demonstra perda ou persistencia deles",
+    "Blocos I2C sequenciais; dados nao garantidamente simultaneos",
+    "Snapshots emSYS0 sao guardados para diagnostico, nao orientacao validada para controle"
+  ]
+}

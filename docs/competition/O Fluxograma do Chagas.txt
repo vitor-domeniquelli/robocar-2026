@@ -1,0 +1,33 @@
+O Fluxograma do Chagas
+
+Máquina de estados :
+
+1-largada
+- espera o gatilho do farol verde
+- roda so o modelo de farol
+
+2-andando
+- segue andando reto usando o método de seguir linha por câmera
+- roda o modelo de detecção de placa
+- aguarda o gatilho de placa para virar (direita ou esquerda)
+- sem gatilho, continua reto
+- caso nao tenha como seguir reto (curva no fim da pista) deve virar para o lado correspondente
+- Deve rodar o modelo de farol tambem, caso tenha algum farol na pista
+
+3- virando
+- entra no estado pelo gatilho de virar da placa
+- nesse estado, deve virar de acordo com alguma estratégia
+- estratégia possivel 1: usando a camera
+- deve identificar a rua que deve virar e se alinhar com a faixa de destino usando visão computacional
+- calibrar a distância correta para virar sem perder a vista da rua
+- estratégia 2: virar usando imu
+- aqui deve calibrar a distância que ele precisa para virar corretamente
+- distância: pegar pela camera realsense (distância da placa)
+- definir um ângulo de curva padrão
+- manter o ângulo ate o gyroscopio dar 90
+- volta a o estado de andando
+
+4-parado
+- gatilho: farol vermelho ou amarelo
+- deve manter o robo parado ate o gatilho farol verde
+- após o verde, volta para andando

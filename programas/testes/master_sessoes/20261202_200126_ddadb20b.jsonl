@@ -1,0 +1,15 @@
+{"data": "2026-12-02T20:01:26.334339-03:00", "monotonic": 6850.170245515, "evento": "sessao", "tipo": "DEMO", "configuracao": {"seguir_borda": false, "confirmar_frames": 3, "sumir_frames": 5, "confianca": 0.6, "avanco_esquerda_m": 0.2, "avanco_direita_m": 0.1, "avanco_frente_m": 0.4, "angulo_esquerda": 90.0, "angulo_direita": 90.0, "esterco_esquerda_us": 1150, "esterco_direita_us": 1850, "antecipacao_esquerda": 0.0, "antecipacao_direita": 0.0, "trim_us": 0, "ganho_reta": 6.0, "mm_por_pulso": 17.76, "saida_m": 0.15, "rearmar_m": 0.4, "timeout_curva_s": 12.0, "timeout_borda_s": 2.0, "timeout_visao_s": 0.8, "timeout_hall_s": 3.0, "tempo_max_s": 180.0, "distancia_max_m": 30.0, "semaforos_percurso": false, "proibido_esquerda": "PARAR", "proibido_direita": "PARAR", "proibido_frente": "PARAR"}, "movimento_real": false}
+{"data": "2026-12-02T20:01:26.341184-03:00", "monotonic": 6850.177091459, "evento": "estado", "anterior": "DESARMADO", "estado": "AGUARDAR_VERDE", "motivo": ""}
+{"data": "2026-12-02T20:01:26.644735-03:00", "monotonic": 6850.4806612, "evento": "estado", "anterior": "AGUARDAR_VERDE", "estado": "ANDANDO", "motivo": ""}
+{"data": "2026-12-02T20:01:26.948783-03:00", "monotonic": 6850.784700848, "evento": "placa_confirmada", "instrucao": "ESQUERDA", "caixa": [0.7, 0.3, 0.8, 0.6]}
+{"data": "2026-12-02T20:01:27.453898-03:00", "monotonic": 6851.289817199, "evento": "passagem_assumida", "instrucao": "ESQUERDA", "frames": 5}
+{"data": "2026-12-02T20:01:27.458589-03:00", "monotonic": 6851.294490051, "evento": "estado", "anterior": "ANDANDO", "estado": "AVANCO", "motivo": "ESQUERDA"}
+{"data": "2026-12-02T20:01:28.665745-03:00", "monotonic": 6852.501664976, "evento": "estado", "anterior": "AVANCO", "estado": "CURVA", "motivo": ""}
+{"data": "2026-12-02T20:01:30.476031-03:00", "monotonic": 6854.311949716, "evento": "estado", "anterior": "CURVA", "estado": "SAIDA", "motivo": ""}
+{"data": "2026-12-02T20:01:31.380518-03:00", "monotonic": 6855.216436771, "evento": "estado", "anterior": "SAIDA", "estado": "ANDANDO", "motivo": ""}
+{"data": "2026-12-02T20:01:33.888226-03:00", "monotonic": 6857.72414464, "evento": "placa_confirmada", "instrucao": "DIREITA", "caixa": [0.7, 0.3, 0.8, 0.6]}
+{"data": "2026-12-02T20:01:34.393417-03:00", "monotonic": 6858.229335047, "evento": "passagem_assumida", "instrucao": "DIREITA", "frames": 5}
+{"data": "2026-12-02T20:01:34.398465-03:00", "monotonic": 6858.23437451, "evento": "estado", "anterior": "ANDANDO", "estado": "AVANCO", "motivo": "DIREITA"}
+{"data": "2026-12-02T20:01:35.004719-03:00", "monotonic": 6858.840637602, "evento": "estado", "anterior": "AVANCO", "estado": "CURVA", "motivo": ""}
+{"data": "2026-12-02T20:01:36.813667-03:00", "monotonic": 6860.64958649, "evento": "estado", "anterior": "CURVA", "estado": "SAIDA", "motivo": ""}
+{"data": "2026-12-02T20:01:37.718564-03:00", "monotonic": 6861.554499156, "evento": "estado", "anterior": "SAIDA", "estado": "ANDANDO", "motivo": ""}

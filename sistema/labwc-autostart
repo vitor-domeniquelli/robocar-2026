@@ -1,0 +1,3 @@
+# SignUrbNav: detecta a saída DSI e aplica paisagem/escala após o Labwc iniciar.
+(sleep 3; /usr/bin/python3 /home/alesana/.local/bin/configure_touch_display.py) &
+(sleep 5; XDG_RUNTIME_DIR=/run/user/1000 WAYLAND_DISPLAY=wayland-0 DISPLAY=:0 /usr/bin/python3 /home/alesana/Desktop/programas/painel_testes.py >>/home/alesana/.cache/painel-testes.log 2>&1) &

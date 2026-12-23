@@ -1,0 +1,14 @@
+{
+  "serial": "920312072189",
+  "altura_m": 0.225,
+  "inclinacao_deg": 0.0,
+  "d_alvo_m": 0.225,
+  "limiar_branco": 200,
+  "margem_horizonte_px": 35,
+  "minimo_segmentos": 1,
+  "quadros_tolerados": 12,
+  "velocidade_m_s": 0.6,
+  "k_d": 1.0,
+  "suavizacao": 0.3,
+  "aceitar_so_esquerda": true
+}

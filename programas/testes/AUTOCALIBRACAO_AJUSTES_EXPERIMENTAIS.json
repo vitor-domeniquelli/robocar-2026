@@ -1,0 +1,25 @@
+{
+  "perfis": {
+    "{\"angulo_graus\": 90, \"distancia_m\": 1, \"mm_por_pulso\": 17.756828042029266}": {
+      "atualizado_em": "2026-12-02T19:38:46-03:00",
+      "condicoes": {
+        "angulo_graus": 90,
+        "distancia_m": 1,
+        "mm_por_pulso": 17.756828042029266
+      },
+      "corte_curva": {
+        "DIREITA": 11.562,
+        "ESQUERDA": 8.5
+      },
+      "corte_reta_pulsos": 19,
+      "parametros_aprendidos": [
+        "curva_DIREITA",
+        "curva_ESQUERDA",
+        "parada"
+      ],
+      "sessao_origem": "0703eb966b9c420b84b62a2e8fdc013f"
+    }
+  },
+  "schema": 1,
+  "status": "EXPERIMENTAL"
+}

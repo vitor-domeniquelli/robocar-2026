@@ -1,0 +1,1940 @@
+Inicio: 2026-11-09T13:48:36-03:00
+Comando: /home/alesana/Desktop/pt_onnx_hef/.venv/bin/python /home/alesana/Desktop/pt_onnx_hef/scripts/export_hailo.py --weights /home/alesana/Desktop/pt_onnx_hef/models/best.pt --data /home/alesana/Desktop/pt_onnx_hef/calibration/dataset.yaml --out /home/alesana/Desktop/pt_onnx_hef/output/robocar_master_yolo11n_hailo8_hailo_model --imgsz 640 --fraction 1.0 --arch hailo8
+
+Ultralytics 8.4.203 🚀 Python-3.10.22 torch-2.14.1+cpu CPU (Intel Core i7-14700)
+WARNING ⚠️ hailo export requires INT8 quantization, enabling it.
+[████████████████░░░░░░░░]  65% | etapa 4/6
+Tempo decorrido: 00:00:00
+Etapa atual: otimizando e calibrando
+YOLO11n summary (fused): 101 layers, 2,583,907 parameters, 0 gradients, 6.4 GFLOPs
+
+[34m[1mPyTorch:[0m starting from '/home/alesana/Desktop/pt_onnx_hef/models/best.pt' with input shape (1, 3, 640, 640) BCHW and output shape(s) (1, 13, 8400) (5.3 MB)
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:00:00
+Etapa atual: gerando o HEF
+[34m[1mHailo:[0m collecting INT8 calibration images from 'data=/home/alesana/Desktop/pt_onnx_hef/calibration/dataset.yaml'
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 491.0±107.8 MB/s, size: 145.6 KB)
+
+[K[34m[1mval: [0mScanning /home/alesana/Desktop/pt_onnx_hef/calibration/labels.cache... 0 images, 58 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 58/58 24.3Mit/s 0.0s
+WARNING ⚠️ Labels are missing or empty in /home/alesana/Desktop/pt_onnx_hef/calibration/labels.cache, training may not work correctly. See https://docs.ultralytics.com/datasets for dataset formatting guidance.
+WARNING ⚠️ [34m[1mHailo:[0m >300 images recommended for INT8 calibration, found 58 images.
+WARNING ⚠️ 
+Hailo level-2 optimization will use 58 calibration images. Hailo recommends at least 1,024 representative images for best accuracy. Pass data="path/to/dataset.yaml". See https://docs.ultralytics.com/integrations/hailo#export-a-hailo-hef-model
+
+[34m[1mONNX:[0m starting export with onnx 1.16.0 opset 11...
+[34m[1mONNX:[0m slimming with onnxslim 0.1.99...
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:00:05
+Etapa atual: gerando o HEF
+[34m[1mONNX:[0m export success ✅ 1.1s, saved as '/home/alesana/Desktop/pt_onnx_hef/models/best.onnx' (10.1 MB)
+[info] Translation started on ONNX model best
+[info] Restored ONNX model best (completion time: 00:00:00.03)
+[info] Extracted ONNXRuntime meta-data for Hailo model (completion time: 00:00:00.15)
+[info] Start nodes mapped from original model: 'images': 'best/input_layer1'.
+[info] End nodes mapped from original model: '/model.23/cv2.0/cv2.0.2/Conv', '/model.23/cv3.0/cv3.0.2/Conv', '/model.23/cv2.1/cv2.1.2/Conv', '/model.23/cv3.1/cv3.1.2/Conv', '/model.23/cv2.2/cv2.2.2/Conv', '/model.23/cv3.2/cv3.2.2/Conv'.
+[info] Translation completed on ONNX model best (completion time: 00:00:00.67)
+[info] Loading model script commands to best from string
+[info] Starting Model Optimization
+[info] Model received quantization params from the hn
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:00:11
+Etapa atual: gerando o HEF
+[info] MatmulDecompose skipped
+[info] Starting Mixed Precision
+[info] Model Optimization Algorithm Mixed Precision is done (completion time is 00:00:00.56)
+[info] LayerNorm Decomposition skipped
+[info] Starting Statistics Collector
+[info] Using dataset with 58 entries for calibration
+
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:00:16
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:00:21
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:00:26
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:00:31
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:00:36
+Etapa atual: gerando o HEF
+Calibration:   0%|          | 0/58 [00:00<?, ?entries/s]
+Calibration:  14%|█▍        | 8/58 [00:24<02:34,  3.09s/entries]
+Calibration:  28%|██▊       | 16/58 [00:24<00:53,  1.28s/entries]
+Calibration:  41%|████▏     | 24/58 [00:24<00:23,  1.42entries/s]
+Calibration:  55%|█████▌    | 32/58 [00:25<00:11,  2.32entries/s]
+Calibration:  69%|██████▉   | 40/58 [00:25<00:05,  3.57entries/s]
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:00:42
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:00:47
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:00:52
+Etapa atual: gerando o HEF
+Calibration:  83%|████████▎ | 48/58 [00:25<00:01,  5.28entries/s]
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:00:57
+Etapa atual: gerando o HEF
+Calibration:  97%|█████████▋| 56/58 [00:40<00:00,  5.28entries/s]
+Calibration: 100%|██████████| 58/58 [00:42<00:00,  1.33entries/s]
+Calibration: 100%|██████████| 58/58 [00:42<00:00,  1.33entries/s]
+Calibration: 100%|██████████| 58/58 [00:42<00:00,  1.38entries/s]
+[info] Model Optimization Algorithm Statistics Collector is done (completion time is 00:00:43.74)
+[info] Starting Fix zp_comp Encoding
+[info] Model Optimization Algorithm Fix zp_comp Encoding is done (completion time is 00:00:00.00)
+[info] Starting Matmul Equalization
+[info] Model Optimization Algorithm Matmul Equalization is done (completion time is 00:00:00.02)
+[info] activation fitting started for best/reduce_sum_softmax1/act_op
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:01:03
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:01:08
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:01:13
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:01:18
+Etapa atual: gerando o HEF
+[info] Finetune encoding skipped
+[info] Bias Correction skipped
+[info] Adaround skipped
+[info] Starting Quantization-Aware Fine-Tuning
+[info] Using dataset with 58 entries for finetune
+Epoch 1/4
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:01:24
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:01:29
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:01:34
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:01:39
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:01:44
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:01:49
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:01:54
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:01:59
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:02:04
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:02:09
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:02:14
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:02:19
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:02:24
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:02:29
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:02:34
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:02:39
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:02:44
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:02:49
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:02:54
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:02:59
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:03:04
+Etapa atual: gerando o HEF
+
+1/7 [===>..........................] - ETA: 10:14 - total_distill_loss: 2.2593 - _distill_loss_best/conv51: 0.1397 - _distill_loss_best/conv54: 1.0000 - _distill_loss_best/conv62: 0.1485 - _distill_loss_best/conv65: 0.0638 - _distill_loss_best/conv77: 0.1584 - _distill_loss_best/conv80: 0.1352 - _distill_loss_best/conv47: 0.1339 - _distill_loss_best/conv58: 0.2045 - _distill_loss_best/conv74: 0.2754
+2/7 [=======>......................] - ETA: 1s - total_distill_loss: 1.9433 - _distill_loss_best/conv51: 0.1446 - _distill_loss_best/conv54: 0.6608 - _distill_loss_best/conv62: 0.1510 - _distill_loss_best/conv65: 0.0769 - _distill_loss_best/conv77: 0.1604 - _distill_loss_best/conv80: 0.1037 - _distill_loss_best/conv47: 0.1384 - _distill_loss_best/conv58: 0.2189 - _distill_loss_best/conv74: 0.2886   
+3/7 [===========>..................] - ETA: 1s - total_distill_loss: 2.0194 - _distill_loss_best/conv51: 0.1445 - _distill_loss_best/conv54: 0.7739 - _distill_loss_best/conv62: 0.1463 - _distill_loss_best/conv65: 0.0694 - _distill_loss_best/conv77: 0.1613 - _distill_loss_best/conv80: 0.0843 - _distill_loss_best/conv47: 0.1371 - _distill_loss_best/conv58: 0.2152 - _distill_loss_best/conv74: 0.2873
+4/7 [================>.............] - ETA: 1s - total_distill_loss: 2.0458 - _distill_loss_best/conv51: 0.1458 - _distill_loss_best/conv54: 0.8304 - _distill_loss_best/conv62: 0.1448 - _distill_loss_best/conv65: 0.0659 - _distill_loss_best/conv77: 0.1607 - _distill_loss_best/conv80: 0.0700 - _distill_loss_best/conv47: 0.1353 - _distill_loss_best/conv58: 0.2115 - _distill_loss_best/conv74: 0.2814
+5/7 [====================>.........] - ETA: 0s - total_distill_loss: 2.0552 - _distill_loss_best/conv51: 0.1393 - _distill_loss_best/conv54: 0.8643 - _distill_loss_best/conv62: 0.1430 - _distill_loss_best/conv65: 0.0671 - _distill_loss_best/conv77: 0.1627 - _distill_loss_best/conv80: 0.0606 - _distill_loss_best/conv47: 0.1326 - _distill_loss_best/conv58: 0.2065 - _distill_loss_best/conv74: 0.2791
+6/7 [========================>.....] - ETA: 0s - total_distill_loss: 1.9819 - _distill_loss_best/conv51: 0.1344 - _distill_loss_best/conv54: 0.8266 - _distill_loss_best/conv62: 0.1383 - _distill_loss_best/conv65: 0.0717 - _distill_loss_best/conv77: 0.1553 - _distill_loss_best/conv80: 0.0596 - _distill_loss_best/conv47: 0.1295 - _distill_loss_best/conv58: 0.1994 - _distill_loss_best/conv74: 0.2672
+7/7 [==============================] - ETA: 0s - total_distill_loss: 1.9798 - _distill_loss_best/conv51: 0.1296 - _distill_loss_best/conv54: 0.8514 - _distill_loss_best/conv62: 0.1352 - _distill_loss_best/conv65: 0.0697 - _distill_loss_best/conv77: 0.1504 - _distill_loss_best/conv80: 0.0620 - _distill_loss_best/conv47: 0.1275 - _distill_loss_best/conv58: 0.1946 - _distill_loss_best/conv74: 0.2592
+7/7 [==============================] - 105s 393ms/step - total_distill_loss: 1.9782 - _distill_loss_best/conv51: 0.1261 - _distill_loss_best/conv54: 0.8700 - _distill_loss_best/conv62: 0.1329 - _distill_loss_best/conv65: 0.0683 - _distill_loss_best/conv77: 0.1468 - _distill_loss_best/conv80: 0.0639 - _distill_loss_best/conv47: 0.1261 - _distill_loss_best/conv58: 0.1910 - _distill_loss_best/conv74: 0.2532
+Epoch 2/4
+
+1/7 [===>..........................] - ETA: 2s - total_distill_loss: 2.0247 - _distill_loss_best/conv51: 0.0997 - _distill_loss_best/conv54: 1.0000 - _distill_loss_best/conv62: 0.1164 - _distill_loss_best/conv65: 0.1059 - _distill_loss_best/conv77: 0.1372 - _distill_loss_best/conv80: 0.0633 - _distill_loss_best/conv47: 0.1182 - _distill_loss_best/conv58: 0.1674 - _distill_loss_best/conv74: 0.2166
+2/7 [=======>......................] - ETA: 1s - total_distill_loss: 3.8296 - _distill_loss_best/conv51: 0.1002 - _distill_loss_best/conv54: 2.8226 - _distill_loss_best/conv62: 0.1172 - _distill_loss_best/conv65: 0.1078 - _distill_loss_best/conv77: 0.1293 - _distill_loss_best/conv80: 0.0578 - _distill_loss_best/conv47: 0.1178 - _distill_loss_best/conv58: 0.1650 - _distill_loss_best/conv74: 0.2118
+3/7 [===========>..................] - ETA: 1s - total_distill_loss: 3.3038 - _distill_loss_best/conv51: 0.1101 - _distill_loss_best/conv54: 2.2151 - _distill_loss_best/conv62: 0.1283 - _distill_loss_best/conv65: 0.1009 - _distill_loss_best/conv77: 0.1432 - _distill_loss_best/conv80: 0.0530 - _distill_loss_best/conv47: 0.1261 - _distill_loss_best/conv58: 0.1795 - _distill_loss_best/conv74: 0.2476
+4/7 [================>.............] - ETA: 1s - total_distill_loss: 3.0529 - _distill_loss_best/conv51: 0.1155 - _distill_loss_best/conv54: 1.9113 - _distill_loss_best/conv62: 0.1345 - _distill_loss_best/conv65: 0.1048 - _distill_loss_best/conv77: 0.1606 - _distill_loss_best/conv80: 0.0535 - _distill_loss_best/conv47: 0.1298 - _distill_loss_best/conv58: 0.1836 - _distill_loss_best/conv74: 0.2594
+5/7 [====================>.........] - ETA: 0s - total_distill_loss: 2.9147 - _distill_loss_best/conv51: 0.1210 - _distill_loss_best/conv54: 1.7291 - _distill_loss_best/conv62: 0.1430 - _distill_loss_best/conv65: 0.0921 - _distill_loss_best/conv77: 0.1829 - _distill_loss_best/conv80: 0.0484 - _distill_loss_best/conv47: 0.1339 - _distill_loss_best/conv58: 0.1900 - _distill_loss_best/conv74: 0.2745
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:03:09
+Etapa atual: gerando o HEF
+6/7 [========================>.....] - ETA: 0s - total_distill_loss: 2.8289 - _distill_loss_best/conv51: 0.1252 - _distill_loss_best/conv54: 1.6055 - _distill_loss_best/conv62: 0.1473 - _distill_loss_best/conv65: 0.1034 - _distill_loss_best/conv77: 0.1892 - _distill_loss_best/conv80: 0.0475 - _distill_loss_best/conv47: 0.1374 - _distill_loss_best/conv58: 0.1940 - _distill_loss_best/conv74: 0.2795
+7/7 [==============================] - ETA: 0s - total_distill_loss: 2.7584 - _distill_loss_best/conv51: 0.1293 - _distill_loss_best/conv54: 1.5190 - _distill_loss_best/conv62: 0.1514 - _distill_loss_best/conv65: 0.0970 - _distill_loss_best/conv77: 0.1917 - _distill_loss_best/conv80: 0.0508 - _distill_loss_best/conv47: 0.1396 - _distill_loss_best/conv58: 0.1972 - _distill_loss_best/conv74: 0.2826
+7/7 [==============================] - 3s 396ms/step - total_distill_loss: 2.7056 - _distill_loss_best/conv51: 0.1323 - _distill_loss_best/conv54: 1.4541 - _distill_loss_best/conv62: 0.1544 - _distill_loss_best/conv65: 0.0921 - _distill_loss_best/conv77: 0.1935 - _distill_loss_best/conv80: 0.0533 - _distill_loss_best/conv47: 0.1413 - _distill_loss_best/conv58: 0.1995 - _distill_loss_best/conv74: 0.2850
+Epoch 3/4
+
+1/7 [===>..........................] - ETA: 2s - total_distill_loss: 2.3033 - _distill_loss_best/conv51: 0.1462 - _distill_loss_best/conv54: 1.0000 - _distill_loss_best/conv62: 0.1668 - _distill_loss_best/conv65: 0.1171 - _distill_loss_best/conv77: 0.1833 - _distill_loss_best/conv80: 0.0572 - _distill_loss_best/conv47: 0.1506 - _distill_loss_best/conv58: 0.2095 - _distill_loss_best/conv74: 0.2727
+2/7 [=======>......................] - ETA: 1s - total_distill_loss: 2.6027 - _distill_loss_best/conv51: 0.1499 - _distill_loss_best/conv54: 1.0792 - _distill_loss_best/conv62: 0.1696 - _distill_loss_best/conv65: 0.2921 - _distill_loss_best/conv77: 0.1853 - _distill_loss_best/conv80: 0.0731 - _distill_loss_best/conv47: 0.1540 - _distill_loss_best/conv58: 0.2145 - _distill_loss_best/conv74: 0.2851
+3/7 [===========>..................] - ETA: 1s - total_distill_loss: 2.4947 - _distill_loss_best/conv51: 0.1505 - _distill_loss_best/conv54: 1.0528 - _distill_loss_best/conv62: 0.1685 - _distill_loss_best/conv65: 0.2293 - _distill_loss_best/conv77: 0.1787 - _distill_loss_best/conv80: 0.0710 - _distill_loss_best/conv47: 0.1540 - _distill_loss_best/conv58: 0.2129 - _distill_loss_best/conv74: 0.2770
+4/7 [================>.............] - ETA: 1s - total_distill_loss: 2.4510 - _distill_loss_best/conv51: 0.1516 - _distill_loss_best/conv54: 1.0396 - _distill_loss_best/conv62: 0.1692 - _distill_loss_best/conv65: 0.1887 - _distill_loss_best/conv77: 0.1868 - _distill_loss_best/conv80: 0.0574 - _distill_loss_best/conv47: 0.1561 - _distill_loss_best/conv58: 0.2158 - _distill_loss_best/conv74: 0.2859
+5/7 [====================>.........] - ETA: 0s - total_distill_loss: 2.4291 - _distill_loss_best/conv51: 0.1516 - _distill_loss_best/conv54: 1.0317 - _distill_loss_best/conv62: 0.1700 - _distill_loss_best/conv65: 0.1591 - _distill_loss_best/conv77: 0.1933 - _distill_loss_best/conv80: 0.0563 - _distill_loss_best/conv47: 0.1571 - _distill_loss_best/conv58: 0.2175 - _distill_loss_best/conv74: 0.2924
+6/7 [========================>.....] - ETA: 0s - total_distill_loss: 2.4241 - _distill_loss_best/conv51: 0.1518 - _distill_loss_best/conv54: 1.0259 - _distill_loss_best/conv62: 0.1709 - _distill_loss_best/conv65: 0.1427 - _distill_loss_best/conv77: 0.2005 - _distill_loss_best/conv80: 0.0541 - _distill_loss_best/conv47: 0.1585 - _distill_loss_best/conv58: 0.2194 - _distill_loss_best/conv74: 0.3003
+7/7 [==============================] - ETA: 0s - total_distill_loss: 2.4131 - _distill_loss_best/conv51: 0.1524 - _distill_loss_best/conv54: 1.0222 - _distill_loss_best/conv62: 0.1714 - _distill_loss_best/conv65: 0.1316 - _distill_loss_best/conv77: 0.1995 - _distill_loss_best/conv80: 0.0564 - _distill_loss_best/conv47: 0.1589 - _distill_loss_best/conv58: 0.2202 - _distill_loss_best/conv74: 0.3005
+7/7 [==============================] - 3s 393ms/step - total_distill_loss: 2.4048 - _distill_loss_best/conv51: 0.1529 - _distill_loss_best/conv54: 1.0194 - _distill_loss_best/conv62: 0.1718 - _distill_loss_best/conv65: 0.1232 - _distill_loss_best/conv77: 0.1987 - _distill_loss_best/conv80: 0.0581 - _distill_loss_best/conv47: 0.1592 - _distill_loss_best/conv58: 0.2208 - _distill_loss_best/conv74: 0.3007
+Epoch 4/4
+
+1/7 [===>..........................] - ETA: 2s - total_distill_loss: 2.2976 - _distill_loss_best/conv51: 0.1484 - _distill_loss_best/conv54: 1.0000 - _distill_loss_best/conv62: 0.1731 - _distill_loss_best/conv65: 0.0443 - _distill_loss_best/conv77: 0.1933 - _distill_loss_best/conv80: 0.0566 - _distill_loss_best/conv47: 0.1575 - _distill_loss_best/conv58: 0.2202 - _distill_loss_best/conv74: 0.3042
+2/7 [=======>......................] - ETA: 1s - total_distill_loss: 2.4866 - _distill_loss_best/conv51: 0.1467 - _distill_loss_best/conv54: 1.0000 - _distill_loss_best/conv62: 0.1693 - _distill_loss_best/conv65: 0.2620 - _distill_loss_best/conv77: 0.1836 - _distill_loss_best/conv80: 0.0607 - _distill_loss_best/conv47: 0.1571 - _distill_loss_best/conv58: 0.2164 - _distill_loss_best/conv74: 0.2908
+3/7 [===========>..................] - ETA: 1s - total_distill_loss: 2.4271 - _distill_loss_best/conv51: 0.1421 - _distill_loss_best/conv54: 1.0132 - _distill_loss_best/conv62: 0.1618 - _distill_loss_best/conv65: 0.2381 - _distill_loss_best/conv77: 0.1676 - _distill_loss_best/conv80: 0.0662 - _distill_loss_best/conv47: 0.1543 - _distill_loss_best/conv58: 0.2106 - _distill_loss_best/conv74: 0.2733
+4/7 [================>.............] - ETA: 1s - total_distill_loss: 2.3717 - _distill_loss_best/conv51: 0.1418 - _distill_loss_best/conv54: 1.0099 - _distill_loss_best/conv62: 0.1606 - _distill_loss_best/conv65: 0.1867 - _distill_loss_best/conv77: 0.1747 - _distill_loss_best/conv80: 0.0547 - _distill_loss_best/conv47: 0.1542 - _distill_loss_best/conv58: 0.2112 - _distill_loss_best/conv74: 0.2779
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:03:14
+Etapa atual: gerando o HEF
+5/7 [====================>.........] - ETA: 0s - total_distill_loss: 2.3438 - _distill_loss_best/conv51: 0.1403 - _distill_loss_best/conv54: 1.0079 - _distill_loss_best/conv62: 0.1613 - _distill_loss_best/conv65: 0.1569 - _distill_loss_best/conv77: 0.1797 - _distill_loss_best/conv80: 0.0497 - _distill_loss_best/conv47: 0.1540 - _distill_loss_best/conv58: 0.2119 - _distill_loss_best/conv74: 0.2820
+6/7 [========================>.....] - ETA: 0s - total_distill_loss: 2.3154 - _distill_loss_best/conv51: 0.1390 - _distill_loss_best/conv54: 1.0048 - _distill_loss_best/conv62: 0.1595 - _distill_loss_best/conv65: 0.1356 - _distill_loss_best/conv77: 0.1846 - _distill_loss_best/conv80: 0.0471 - _distill_loss_best/conv47: 0.1534 - _distill_loss_best/conv58: 0.2104 - _distill_loss_best/conv74: 0.2811
+7/7 [==============================] - ETA: 0s - total_distill_loss: 2.3045 - _distill_loss_best/conv51: 0.1388 - _distill_loss_best/conv54: 1.0041 - _distill_loss_best/conv62: 0.1587 - _distill_loss_best/conv65: 0.1313 - _distill_loss_best/conv77: 0.1806 - _distill_loss_best/conv80: 0.0491 - _distill_loss_best/conv47: 0.1534 - _distill_loss_best/conv58: 0.2102 - _distill_loss_best/conv74: 0.2785
+7/7 [==============================] - 3s 396ms/step - total_distill_loss: 2.2963 - _distill_loss_best/conv51: 0.1386 - _distill_loss_best/conv54: 1.0036 - _distill_loss_best/conv62: 0.1581 - _distill_loss_best/conv65: 0.1282 - _distill_loss_best/conv77: 0.1775 - _distill_loss_best/conv80: 0.0505 - _distill_loss_best/conv47: 0.1534 - _distill_loss_best/conv58: 0.2099 - _distill_loss_best/conv74: 0.2765
+[info] Model Optimization Algorithm Quantization-Aware Fine-Tuning is done (completion time is 00:01:56.38)
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:03:20
+Etapa atual: gerando o HEF
+[info] Starting Layer Noise Analysis
+
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:03:25
+Etapa atual: gerando o HEF
+Full Quant Analysis:   0%|          | 0/2 [00:00<?, ?iterations/s]
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:03:30
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:03:35
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:03:40
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:03:45
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:03:50
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:03:55
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:04:00
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:04:05
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:04:10
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:04:15
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:04:20
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:04:25
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:04:30
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:04:35
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:04:40
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:04:45
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:04:50
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:04:55
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:05:00
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:05:05
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:05:10
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:05:15
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:05:20
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:05:25
+Etapa atual: gerando o HEF
+Full Quant Analysis:  50%|█████     | 1/2 [00:01<00:01,  1.06s/iterations]
+Full Quant Analysis: 100%|██████████| 2/2 [02:05<00:00, 73.71s/iterations]
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:05:31
+Etapa atual: gerando o HEF
+Full Quant Analysis: 100%|██████████| 2/2 [02:06<00:00, 73.71s/iterations]
+Full Quant Analysis: 100%|██████████| 2/2 [02:06<00:00, 63.21s/iterations]
+[info] Model Optimization Algorithm Layer Noise Analysis is done (completion time is 00:02:08.60)
+[info] Model Optimization is done
+[info] To achieve optimal performance, set the compiler_optimization_level to "max" by adding performance_param(compiler_optimization_level=max) to the model script. Note that this may increase compilation time.
+[info] Loading network parameters
+[info] Starting Hailo allocation and compilation flow
+[info] Adding an output layer after conv51
+[info] Adding an output layer after conv54
+[info] Adding an output layer after conv62
+[info] Adding an output layer after conv65
+[info] Adding an output layer after conv77
+[info] Adding an output layer after conv80
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:05:36
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:05:41
+Etapa atual: gerando o HEF
+[info] Finding the best partition to contexts...
+[info] Iteration #1 - Contexts: 2
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:05:46
+Etapa atual: gerando o HEF
+[info] Iteration #1 - Contexts: 2,
+[info] Iteration #2 - Contexts: 2
+[info] Iteration #2 - Contexts: 2,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:05:51
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:05:56
+Etapa atual: gerando o HEF
+[info] Iteration #3 - Contexts: 2
+[info] Iteration #3 - Contexts: 2,
+[info] Iteration #4 - Contexts: 2
+[info] Iteration #4 - Contexts: 2,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:06:02
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:06:07
+Etapa atual: gerando o HEF
+[info] Iteration #5 - Contexts: 2
+[info] Iteration #5 - Contexts: 2,
+[info] Iteration #6 - Contexts: 2
+[info] Iteration #6 - Contexts: 2,
+[info] Iteration #7 - Contexts: 2
+[info] Iteration #7 - Contexts: 2,
+[info] Iteration #8 - Contexts: 2
+[info] Iteration #8 - Contexts: 2,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:06:12
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:06:17
+Etapa atual: gerando o HEF
+[info] Iteration #9 - Contexts: 2
+[info] Iteration #9 - Contexts: 2,
+[info] Iteration #10 - Contexts: 2
+[info] Iteration #10 - Contexts: 2,
+[info] Iteration #11 - Contexts: 2
+[info] Iteration #11 - Contexts: 2,
+[info] Iteration #12 - Contexts: 3
+[info] Iteration #12 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:06:23
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:06:28
+Etapa atual: gerando o HEF
+[info] Iteration #13 - Contexts: 3
+[info] Iteration #13 - Contexts: 3,
+[info] Iteration #14 - Contexts: 3
+[info] Iteration #14 - Contexts: 3,
+[info] Iteration #15 - Contexts: 3
+[info] Iteration #15 - Contexts: 3,
+[info] Iteration #16 - Contexts: 3
+[info] Iteration #16 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:06:33
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:06:38
+Etapa atual: gerando o HEF
+[info] Iteration #17 - Contexts: 3
+[info] Iteration #17 - Contexts: 3,
+[info] Iteration #18 - Contexts: 3
+[info] Iteration #18 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:06:44
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:06:49
+Etapa atual: gerando o HEF
+[info] Iteration #19 - Contexts: 3
+[info] Iteration #19 - Contexts: 3,
+[info] Iteration #20 - Contexts: 3
+[info] Iteration #20 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:06:54
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:06:59
+Etapa atual: gerando o HEF
+[info] Iteration #21 - Contexts: 3
+[info] Iteration #21 - Contexts: 3,
+[info] Iteration #22 - Contexts: 3
+[info] Iteration #22 - Contexts: 3,
+[info] Iteration #23 - Contexts: 3
+[info] Iteration #23 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:07:05
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:07:10
+Etapa atual: gerando o HEF
+[info] Iteration #24 - Contexts: 3
+[info] Iteration #24 - Contexts: 3,
+[info] Iteration #25 - Contexts: 3
+[info] Iteration #25 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:07:15
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:07:20
+Etapa atual: gerando o HEF
+[info] Iteration #26 - Contexts: 3
+[info] Iteration #26 - Contexts: 3,
+[info] Iteration #27 - Contexts: 3
+[info] Iteration #27 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:07:26
+Etapa atual: gerando o HEF
+[info] Iteration #28 - Contexts: 3
+[info] Iteration #28 - Contexts: 3,
+[info] Iteration #29 - Contexts: 3
+[info] Iteration #29 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:07:32
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:07:37
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:07:42
+Etapa atual: gerando o HEF
+[info] Iteration #30 - Contexts: 3
+[info] Iteration #30 - Contexts: 3,
+[info] Iteration #31 - Contexts: 3
+[info] Iteration #31 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:07:47
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:07:52
+Etapa atual: gerando o HEF
+[info] Iteration #32 - Contexts: 3
+[info] Iteration #32 - Contexts: 3,
+[info] Iteration #33 - Contexts: 3
+[info] Iteration #33 - Contexts: 3,
+[info] Iteration #34 - Contexts: 3
+[info] Iteration #34 - Contexts: 3,
+[info] Iteration #35 - Contexts: 3
+[info] Iteration #35 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:07:57
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:08:02
+Etapa atual: gerando o HEF
+[info] Iteration #36 - Contexts: 3
+[info] Iteration #36 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:08:08
+Etapa atual: gerando o HEF
+[info] Iteration #37 - Contexts: 3
+[info] Iteration #37 - Contexts: 3,
+[info] Iteration #38 - Contexts: 3
+[info] Iteration #38 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:08:14
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:08:19
+Etapa atual: gerando o HEF
+[info] Iteration #39 - Contexts: 3
+[info] Iteration #39 - Contexts: 3,
+[info] Iteration #40 - Contexts: 3
+[info] Iteration #40 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:08:25
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:08:30
+Etapa atual: gerando o HEF
+[info] Iteration #41 - Contexts: 3
+[info] Iteration #41 - Contexts: 3,
+[info] Iteration #42 - Contexts: 3
+[info] Iteration #42 - Contexts: 3,
+[info] Iteration #43 - Contexts: 3
+[info] Iteration #43 - Contexts: 3,
+[info] Iteration #44 - Contexts: 3
+[info] Iteration #44 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:08:36
+Etapa atual: gerando o HEF
+[info] Iteration #45 - Contexts: 3
+[info] Iteration #45 - Contexts: 3,
+[info] Iteration #46 - Contexts: 3
+[info] Iteration #46 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:08:41
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:08:46
+Etapa atual: gerando o HEF
+[info] Iteration #47 - Contexts: 3
+[info] Iteration #47 - Contexts: 3,
+[info] Iteration #48 - Contexts: 3
+[info] Iteration #48 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:08:52
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:08:57
+Etapa atual: gerando o HEF
+[info] Iteration #49 - Contexts: 3
+[info] Iteration #49 - Contexts: 3,
+[info] Iteration #50 - Contexts: 3
+[info] Iteration #50 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:09:02
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:09:07
+Etapa atual: gerando o HEF
+[info] Iteration #51 - Contexts: 3
+[info] Iteration #51 - Contexts: 3,
+[info] Iteration #52 - Contexts: 3
+[info] Iteration #52 - Contexts: 3,
+[info] Iteration #53 - Contexts: 3
+[info] Iteration #53 - Contexts: 3,
+[info] Iteration #54 - Contexts: 3
+[info] Iteration #54 - Contexts: 3,
+[info] Iteration #55 - Contexts: 3
+[info] Iteration #55 - Contexts: 3,
+[info] Iteration #56 - Contexts: 3
+[info] Iteration #56 - Contexts: 3,
+[info] Iteration #57 - Contexts: 3
+[info] Iteration #57 - Contexts: 3,
+[info] Iteration #58 - Contexts: 3
+[info] Iteration #58 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:09:13
+Etapa atual: gerando o HEF
+[info] Iteration #59 - Contexts: 3
+[info] Iteration #59 - Contexts: 3,
+[info] Iteration #60 - Contexts: 3
+[info] Iteration #60 - Contexts: 3,
+[info] Iteration #61 - Contexts: 3
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:09:18
+Etapa atual: gerando o HEF
+[info] Iteration #61 - Contexts: 3,
+[info] Iteration #62 - Contexts: 3
+[info] Iteration #62 - Contexts: 3,
+[info] Iteration #63 - Contexts: 3
+[info] Iteration #63 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:09:23
+Etapa atual: gerando o HEF
+[info] Iteration #64 - Contexts: 3
+[info] Iteration #64 - Contexts: 3,
+[info] Iteration #65 - Contexts: 3
+[info] Iteration #65 - Contexts: 3,
+[info] Iteration #66 - Contexts: 3
+[info] Iteration #66 - Contexts: 3,
+[info] Iteration #67 - Contexts: 3
+[info] Iteration #67 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:09:29
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:09:34
+Etapa atual: gerando o HEF
+[info] Iteration #68 - Contexts: 3
+[info] Iteration #68 - Contexts: 3,
+[info] Iteration #69 - Contexts: 3
+[info] Iteration #69 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:09:39
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:09:44
+Etapa atual: gerando o HEF
+[info] Iteration #70 - Contexts: 3
+[info] Iteration #70 - Contexts: 3,
+[info] Iteration #71 - Contexts: 3
+[info] Iteration #71 - Contexts: 3,
+[info] Iteration #72 - Contexts: 3
+[info] Iteration #72 - Contexts: 3,
+[info] Iteration #73 - Contexts: 3
+[info] Iteration #73 - Contexts: 3,
+[info] Iteration #74 - Contexts: 3
+[info] Iteration #74 - Contexts: 3,
+[info] Iteration #75 - Contexts: 3
+[info] Iteration #75 - Contexts: 3,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:09:49
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:09:54
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:09:59
+Etapa atual: gerando o HEF
+[info] Iteration #76 - Contexts: 3
+[info] Iteration #76 - Contexts: 3,
+[info] Iteration #77 - Contexts: 3
+[info] Iteration #77 - Contexts: 3,
+[info] Iteration #78 - Contexts: 3
+[info] Iteration #78 - Contexts: 3,
+[info] Iteration #79 - Contexts: 3
+[info] Iteration #79 - Contexts: 3,
+[info] Iteration #80 - Contexts: 3
+[info] Iteration #80 - Contexts: 3,
+[info] Iteration #81 - Contexts: 3
+[info] Iteration #81 - Contexts: 3,
+[info] Iteration #82 - Contexts: 3
+[info] Iteration #82 - Contexts: 3,
+[info] Iteration #83 - Contexts: 3
+[info] Iteration #83 - Contexts: 3,
+[info] Iteration #84 - Contexts: 3
+[info] Iteration #84 - Contexts: 3,
+[info] Iteration #85 - Contexts: 3
+[info] Iteration #85 - Contexts: 3,
+[info] Iteration #86 - Contexts: 3
+[info] Iteration #86 - Contexts: 3,
+[info] Iteration #87 - Contexts: 3
+[info] Iteration #87 - Contexts: 3,
+[info] Iteration #88 - Contexts: 3
+[info] Iteration #88 - Contexts: 3,
+[info] Iteration #89 - Contexts: 3
+[info] Iteration #89 - Contexts: 3,
+[info] Iteration #90 - Contexts: 3
+[info] Iteration #90 - Contexts: 3,
+[info] Iteration #91 - Contexts: 3
+[info] Iteration #91 - Contexts: 3,
+[info] Iteration #92 - Contexts: 3
+[info] Iteration #92 - Contexts: 3,
+[info] Iteration #93 - Contexts: 3
+[info] Iteration #93 - Contexts: 3,
+[info] Iteration #94 - Contexts: 3
+[info] Iteration #94 - Contexts: 3,
+[info] Iteration #95 - Contexts: 3
+[info] Iteration #95 - Contexts: 3,
+[info] Iteration #96 - Contexts: 3
+[info] Iteration #96 - Contexts: 3,
+[info] Iteration #97 - Contexts: 3
+[info] Iteration #97 - Contexts: 3,
+[info] Iteration #98 - Contexts: 3
+[info] Iteration #98 - Contexts: 3,
+[info] Iteration #99 - Contexts: 3
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:10:04
+Etapa atual: gerando o HEF
+[info] Iteration #99 - Contexts: 3,
+[info] Iteration #100 - Contexts: 3
+[info] Iteration #100 - Contexts: 3,
+[info] Iteration #101 - Contexts: 3
+[info] Iteration #101 - Contexts: 3,
+[info] Iteration #102 - Contexts: 3
+[info] Iteration #102 - Contexts: 3,
+[info] Iteration #103 - Contexts: 3
+[info] Iteration #103 - Contexts: 3,
+[info] Iteration #104 - Contexts: 3
+[info] Iteration #104 - Contexts: 3,
+[info] Iteration #105 - Contexts: 3
+[info] Iteration #105 - Contexts: 3,
+[info] Iteration #106 - Contexts: 3
+[info] Iteration #106 - Contexts: 3,
+[info] Iteration #107 - Contexts: 4
+[info] Iteration #107 - Contexts: 4,
+[info] Iteration #108 - Contexts: 4
+[info] Iteration #108 - Contexts: 4,
+[info] Iteration #109 - Contexts: 4
+[info] Iteration #109 - Contexts: 4,
+[info] Iteration #110 - Contexts: 4
+[info] Iteration #110 - Contexts: 4,
+[info] Iteration #111 - Contexts: 4
+[info] Iteration #111 - Contexts: 4,
+[info] Iteration #112 - Contexts: 4
+[info] Iteration #112 - Contexts: 4,
+[info] Iteration #113 - Contexts: 4
+[info] Iteration #113 - Contexts: 4,
+[info] Iteration #114 - Contexts: 4
+[info] Iteration #114 - Contexts: 4,
+[info] Iteration #115 - Contexts: 4
+[info] Iteration #115 - Contexts: 4,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:10:10
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:10:15
+Etapa atual: gerando o HEF
+[info] Iteration #116 - Contexts: 4
+[info] Iteration #116 - Contexts: 4,
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:10:20
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:10:25
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:10:30
+Etapa atual: gerando o HEF
+[info] Iteration #117 - Contexts: 4
+[info] Iteration #117 - Contexts: 4,
+[info] Iteration #118 - Contexts: 4
+[info] Iteration #118 - Contexts: 4,
+[info] Iteration #119 - Contexts: 4
+[info] Iteration #119 - Contexts: 4,
+[info] Iteration #120 - Contexts: 4
+[info] Iteration #120 - Contexts: 4,
+[info] Iteration #121 - Contexts: 4
+[info] Iteration #121 - Contexts: 4,
+[info] Iteration #122 - Contexts: 4
+[info] Iteration #122 - Contexts: 4,
+[info] Iteration #123 - Contexts: 4
+[info] Iteration #123 - Contexts: 4,
+[info] Iteration #124 - Contexts: 4
+[info] Iteration #124 - Contexts: 4,
+[info] Iteration #125 - Contexts: 4
+[info] Iteration #125 - Contexts: 4,
+[info] Iteration #126 - Contexts: 4
+[info] Iteration #126 - Contexts: 4,
+[info] Iteration #127 - Contexts: 4
+[info] Iteration #127 - Contexts: 4,
+[info] Iteration #128 - Contexts: 4
+[info] Iteration #128 - Contexts: 4,
+[info] Iteration #129 - Contexts: 4
+[info] Iteration #129 - Contexts: 4,
+[info] Iteration #130 - Contexts: 4
+[info] Iteration #130 - Contexts: 4,
+[info] Iteration #131 - Contexts: 4
+[info] Iteration #131 - Contexts: 4,
+[info] Iteration #132 - Contexts: 4
+[info] Iteration #132 - Contexts: 4,
+[info] Iteration #133 - Contexts: 4
+[info] Iteration #133 - Contexts: 4,
+[info] Iteration #134 - Contexts: 4
+[info] Iteration #134 - Contexts: 4,
+[info] Iteration #135 - Contexts: 4
+[info] Iteration #135 - Contexts: 4,
+[info] Iteration #136 - Contexts: 4
+[info] Iteration #136 - Contexts: 4,
+[info] Iteration #137 - Contexts: 4
+[info] Iteration #137 - Contexts: 4,
+[info] Iteration #138 - Contexts: 4
+[info] Iteration #138 - Contexts: 4,
+[info] Iteration #139 - Contexts: 4
+[info] Iteration #139 - Contexts: 4,
+[info] Iteration #140 - Contexts: 4
+[info] Iteration #140 - Contexts: 4,
+[info] Iteration #141 - Contexts: 4
+[info] Iteration #141 - Contexts: 4,
+[info] Iteration #142 - Contexts: 4
+[info] Iteration #142 - Contexts: 4,
+[info] Iteration #143 - Contexts: 4
+[info] Iteration #143 - Contexts: 4,
+[info] Iteration #144 - Contexts: 4
+[info] Iteration #144 - Contexts: 4,
+[info] Iteration #145 - Contexts: 4
+[info] Iteration #145 - Contexts: 4,
+[info] Iteration #146 - Contexts: 4
+[info] Iteration #146 - Contexts: 4,
+[info] Iteration #147 - Contexts: 4
+[info] Iteration #147 - Contexts: 4,
+[info] Iteration #148 - Contexts: 4
+[info] Iteration #148 - Contexts: 4,
+[info] Iteration #149 - Contexts: 4
+[info] Iteration #149 - Contexts: 4,
+[info] Iteration #150 - Contexts: 4
+[info] Iteration #150 - Contexts: 4,
+[info] Iteration #151 - Contexts: 4
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:10:35
+Etapa atual: gerando o HEF
+[info] Iteration #151 - Contexts: 4,
+[info] Iteration #152 - Contexts: 4
+[info] Iteration #152 - Contexts: 4,
+[info] Iteration #153 - Contexts: 4
+[info] Iteration #153 - Contexts: 4,
+[info] Iteration #154 - Contexts: 4
+[info] Iteration #154 - Contexts: 4,
+[info] Iteration #155 - Contexts: 4
+[info] Iteration #155 - Contexts: 4,
+[info] Iteration #156 - Contexts: 4
+[info] Iteration #156 - Contexts: 4,
+[info] Iteration #157 - Contexts: 4
+[info] Iteration #157 - Contexts: 4,
+[info] Iteration #158 - Contexts: 4
+[info] Iteration #158 - Contexts: 4,
+[info] Iteration #159 - Contexts: 4
+[info] Iteration #159 - Contexts: 4,
+[info] Iteration #160 - Contexts: 4
+[info] Iteration #160 - Contexts: 4,
+[info] Iteration #161 - Contexts: 4
+[info] Iteration #161 - Contexts: 4,
+[info] Iteration #162 - Contexts: 4
+[info] Iteration #162 - Contexts: 4,
+[info] Iteration #163 - Contexts: 4
+[info] Iteration #163 - Contexts: 4,
+[info] Iteration #164 - Contexts: 4
+[info] Iteration #164 - Contexts: 4,
+[info] Iteration #165 - Contexts: 5
+[info] Iteration #165 - Contexts: 5,
+[info] Iteration #166 - Contexts: 5
+[info] Iteration #166 - Contexts: 5,
+[info] Iteration #167 - Contexts: 5
+[info] Iteration #167 - Contexts: 5,
+[info] Iteration #168 - Contexts: 5
+[info] Iteration #168 - Contexts: 5,
+[info] Iteration #169 - Contexts: 5
+[info] Iteration #169 - Contexts: 5,
+[info] Iteration #170 - Contexts: 5
+[info] Iteration #170 - Contexts: 5,
+[info] Iteration #171 - Contexts: 5
+[info] Iteration #171 - Contexts: 5,
+[info] Iteration #172 - Contexts: 5
+[info] Iteration #172 - Contexts: 5,
+[info] Iteration #173 - Contexts: 5
+[info] Iteration #173 - Contexts: 5,
+[info] Iteration #174 - Contexts: 5
+[info] Iteration #174 - Contexts: 5,
+[info] Iteration #175 - Contexts: 5
+[info] Iteration #175 - Contexts: 5,
+[info] Iteration #176 - Contexts: 5
+[info] Iteration #176 - Contexts: 5,
+
+[<==>....................................] 
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:10:41
+Etapa atual: gerando o HEF
+[info] Using Multi-context flow
+[info] Resources optimization guidelines: Strategy -> GREEDY Objective -> MAX_FPS
+[info] Resources optimization params: max_control_utilization=60%, max_compute_utilization=60%, max_compute_16bit_utilization=60%, max_memory_utilization (weights)=60%, max_input_aligner_utilization=60%, max_apu_utilization=60%
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:10:47
+Etapa atual: gerando o HEF
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:10:52
+Etapa atual: gerando o HEF
+[info] ew_add2: Pass
+[info] conv_feature_splitter2_1: Pass
+[info] conv_feature_splitter3_1: Pass
+[info] conv10: Pass
+[info] input_layer1: Pass
+[info] conv_feature_splitter3_2: Pass
+[info] ew_add3: Pass
+[info] conv14: Pass
+[info] conv_feature_splitter1_2: Pass
+[info] concat1: Pass
+[info] conv17: Pass
+[info] conv_feature_splitter2_2: Pass
+[info] conv_feature_splitter1_1: Pass
+[info] conv16: Pass
+[info] concat3: Pass
+[info] conv19: Pass
+[info] conv11: Pass
+[info] conv5: Pass
+[info] conv15: Pass
+[info] conv6: Pass
+[info] maxpool1: Pass
+[info] ew_add4: Pass
+[info] conv18: Pass
+[info] ew_add1: Pass
+[info] conv20: Pass
+[info] conv9: Pass
+[info] ew_add5: Pass
+[info] concat4: Pass
+[info] concat2: Pass
+[info] conv21: Pass
+[info] conv_feature_splitter5_2: Pass
+[info] conv_feature_splitter4_1: Pass
+[info] conv_feature_splitter6_1: Pass
+[info] conv27: Pass
+[info] conv33: Pass
+[info] concat5: Pass
+[info] context_0_to_context_1_2: Pass
+[info] conv31: Pass
+[info] conv_feature_splitter6_2: Pass
+[info] conv_feature_splitter4_2: Pass
+[info] conv1_sd0: Pass
+[info] conv28: Pass
+[info] context_0_to_context_1_4: Pass
+[info] conv1_sd2: Pass
+[info] context_0_to_context_1_9: Pass
+[info] maxpool3: Pass
+[info] conv1_sd3: Pass
+[info] conv25: Pass
+[info] conv32: Pass
+[info] conv29: Pass
+[info] conv24: Pass
+[info] conv_feature_splitter5_1: Pass
+[info] conv12_sdc: Pass
+[info] concat7: Pass
+[info] context_0_to_context_1_6: Pass
+[info] conv4_sd1: Pass
+[info] ew_add6: Pass
+[info] context_0_to_context_1_11: Pass
+[info] conv7_sdc: Pass
+[info] context_0_to_context_1_0: Pass
+[info] conv12_sd2: Pass
+[info] conv22: Pass
+[info] conv30: Pass
+[info] conv4_sdc: Pass
+[info] concat6: Pass
+[info] conv2_sdc: Pass
+[info] conv2_sd0: Pass
+[info] conv1_sdc: Pass
+[info] conv1_sd1: Pass
+[info] normalization1_sd0: Pass
+[info] conv26: Pass
+[info] conv7_sd1: Pass
+[info] conv2_sd3: Pass
+[info] normalization1_sdc: Pass
+[info] conv7_sd0: Pass
+[info] conv2_sd2: Pass
+[info] conv2_sd1: Pass
+[info] conv12_sd0: Pass
+[info] conv7_sd3: Pass
+[info] conv4_sd0: Pass
+[info] conv7_sd2: Pass
+[info] normalization1_sd1: Pass
+[info] maxpool2: Pass
+[info] conv12_sd1: Pass
+[info] output_from_conv51_to_yolov8_nms_postprocess: Pass
+[info] output_from_conv54_to_yolov8_nms_postprocess: Pass
+[info] output_from_conv62_to_yolov8_nms_postprocess: Pass
+[info] reduce_sum_softmax1: Pass
+[info] conv38: Pass
+[info] matmul2_reshape: Pass
+[info] dw1_defuse_reshape_hxf_to_w_transposed: Pass
+[info] activation1: Pass
+[info] resize1: Pass
+[info] dw1_defuse_width_feature_reshape: Pass
+[info] reduce_max_softmax1: Pass
+[info] ew_mult_softmax1: Pass
+[info] conv37: Pass
+[info] dw1_defuse_1x1: Pass
+[info] concat8: Pass
+[info] conv_feature_splitter6_3: Pass
+[info] matmul2: Pass
+[info] matmul1: Pass
+[info] concat9: Pass
+[info] conv36: Pass
+[info] conv42: Pass
+[info] conv_feature_splitter7_2: Pass
+[info] conv39: Pass
+[info] conv41: Pass
+[info] ew_sub_softmax1: Pass
+[info] resize2: Pass
+[info] conv56: Pass
+[info] concat10: Pass
+[info] ew_add11: Pass
+[info] concat15: Pass
+[info] ew_add12: Pass
+[info] ew_add10: Pass
+[info] conv_feature_splitter9_1: Pass
+[info] conv_feature_splitter7_1: Pass
+[info] conv58: Pass
+[info] concat12: Pass
+[info] conv57: Pass
+[info] conv59: Pass
+[info] conv68: Pass
+[info] conv_feature_splitter10_2: Pass
+[info] conv43: Pass
+[info] conv67: Pass
+[info] conv_feature_splitter8_2: Pass
+[info] conv62: Pass
+[info] concat14: Pass
+[info] concat13: Pass
+[info] conv69: Pass
+[info] conv61: Pass
+[info] conv46: Pass
+[info] concat11: Pass
+[info] conv49_sdc: Pass
+[info] conv_feature_splitter9_2: Pass
+[info] context_1_to_context_2_19: Pass
+[info] smuffers_shortcut_conv49_to_conv50: Pass
+[info] context_1_to_context_2_21: Pass
+[info] context_1_to_context_2_23: Pass
+[info] context_1_to_context_2_15: Pass
+[info] conv_feature_splitter8_1: Pass
+[info] dw2_sdc: Pass
+[info] conv45: Pass
+[info] context_1_to_context_2_13: Pass
+[info] conv48: Pass
+[info] conv47: Pass
+[info] conv50_sdc: Pass
+[info] dw4: Pass
+[info] context_0_to_context_1_in_8: Pass
+[info] conv_feature_splitter10_1: Pass
+[info] conv60: Pass
+[info] conv50_sd0: Pass
+[info] context_0_to_context_1_in_5: Pass
+[info] conv70: Pass
+[info] conv54: Pass
+[info] context_1_to_context_2_17: Pass
+[info] dw2_sd0: Pass
+[info] conv51: Pass
+[info] sh_from_conv47_to_conv49_sd0-1_dw2_sd0-1: Pass
+[info] conv64: Pass
+[info] conv53: Pass
+[info] conv49_sd1: Pass
+[info] context_0_to_context_1_in_1: Pass
+[info] dw5: Pass
+[info] dw2_sd1: Pass
+[info] conv52: Pass
+[info] context_0_to_context_1_in_10: Pass
+[info] context_0_to_context_1_in_12: Pass
+[info] conv63: Pass
+[info] context_0_to_context_1_in_3: Pass
+[info] conv50_sd1: Pass
+[info] dw3_sdc: Pass
+[info] context_0_to_context_1_in_7: Pass
+[info] dw3_sd0: Pass
+[info] conv49_sd0: Pass
+[info] dw3_sd1: Pass
+[info] output_from_conv77_to_yolov8_nms_postprocess: Pass
+[info] output_from_conv65_to_yolov8_nms_postprocess: Pass
+[info] output_from_conv80_to_yolov8_nms_postprocess: Pass
+[info] ew_add14: Pass
+[info] dw6_d0: Pass
+[info] conv79: Pass
+[info] dw6_fs: Pass
+[info] dw6_d1: Pass
+[info] dw6_d2: Pass
+[info] conv73: Pass
+[info] dw7: Pass
+[info] conv77: Pass
+[info] conv65: Pass
+[info] ew_add13: Pass
+[info] conv78: Pass
+[info] conv75_sdc: Pass
+[info] conv76: Pass
+[info] context_1_to_context_2_in_14: Pass
+[info] conv71: Pass
+[info] conv74_d1: Pass
+[info] dw6_dc: Pass
+[info] concat16: Pass
+[info] conv72: Pass
+[info] conv74_d0: Pass
+[info] concat17: Pass
+[info] conv75_sd0: Pass
+[info] conv75_sd2: Pass
+[info] conv75_sd1: Pass
+[info] conv74_dc: Pass
+[info] context_1_to_context_2_in_24: Pass
+[info] conv80: Pass
+[info] context_1_to_context_2_in_20: Pass
+[info] context_1_to_context_2_in_16: Pass
+[info] context_1_to_context_2_in_22: Pass
+[info] context_1_to_context_2_in_18: Pass
+[info] Solving the allocation (Mapping), time per context: 59m 59s
+
+
+[info] Context:0/0 Iteration 0: Mapping prepost...          
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1                                                                                                  
+ worker2                                                                                                  
+ worker3                                                                                                  
+
+  00:00
+[info] Context:0/2 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0                                                                                                  
+ worker1                                                                                                  
+ worker2                                                                                                  
+ worker3                                                                                                  
+
+  00:00
+[info] Context:0/2 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0                                                                                                  
+ worker1                                                                                                  
+ worker2  *          *          *          *          *          *          *          *          V       
+ worker3                                                                                                  
+
+  00:00
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1                                                                                                  
+ worker2  *          *          *          *          *          *          *          *          V       
+ worker3                                                                                                  
+
+  00:00
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1                                                                                                  
+ worker2  *          *          *          *          *          *          *          *          V       
+ worker3  *          *          *          *          *          *          *          *          V       
+
+  00:00
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  *          *          *          *          *          *          *          *          V       
+ worker3  *          *          *          *          *          *          *          *          V       
+
+  00:00
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  *          *          *          *          *          *          *          *          V       
+ worker3  *          *          *          *          *          *          *          *          V       
+
+  00:00
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  *          V          *          V          *          *          V          *          V       
+ worker3  *          *          *          *          *          *          *          *          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          *          *          V          *          V       
+ worker3  *          *          *          *          *          *          *          *          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          *          V          V          V          V       
+ worker3  *          *          *          *          *          *          *          *          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          *          *          *          *          *          *          *          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          *          *          *          *          *          *          *          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          *          *          *          *          *          *          *          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          *          *          *          *          *          *          *          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          *          *          *          *          *          *          *          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          *          *          *          *          *          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          *          *          *          *          *          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          V          *          V          *          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          *          *          *          *          *          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          V          V          *          V          V          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          *          *          *          *          *          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          V          V          *          V          V          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          *          *          *          *          *          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          V          V          *          V          V          V          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          *          *          *          *          *          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          V          V          *          V          V          V          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          *          *          *          *          *          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          V          V          *          V          V          V          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          V          V          *          V          V          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          V          V          *          V          V          V          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          V          V          *          V          V          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          V          V          *          V          V          V          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          V          V          *          V          V          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          V          V          *          V          V          V          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          V          V          *          V          V          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          V          V          *          V          V          V          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          V          V          *          V          V          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          V          V          *          V          V          V          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          V          V          *          V          V          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          V          V          *          V          V          V          V       
+ worker1  *          *          *          *          *          V          *          *          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          V          V          *          V          V          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          V          V          *          V          V          V          V       
+ worker1  *          *          V          *          V          V          *          V          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          V          V          *          V          V          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          V          V          *          V          V          V          V       
+ worker1  V          V          V          *          V          V          V          V          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          V          V          *          V          V          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          V          V          *          V          V          V          V       
+ worker1  V          V          V          *          V          V          V          V          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          V          V          *          V          V          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          V          V          *          V          V          V          V       
+ worker1  V          V          V          *          V          V          V          V          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          V          V          *          V          V          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          V          V          *          V          V          V          V       
+ worker1  V          V          V          *          V          V          V          V          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          V          V          *          V          V          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          V          V          *          V          V          V          V       
+ worker1  V          V          V          *          V          V          V          V          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          V          V          *          V          V          V          V       
+
+  00:01
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          V          V          V          *          V          V          V          V       
+ worker1  V          V          V          *          V          V          V          V          V       
+ worker2  V          V          *          V          V          V          V          V          V       
+ worker3  *          V          V          V          *          V          V          V          V       
+
+  00:02
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          V          V          V          *          V          V          V          V       
+ worker1  V          V          V          *          V          V          V          V          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  *          V          V          V          *          V          V          V          V       
+
+  00:02
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          V          V          V          *          V          V          V          V       
+ worker1  V          V          V          *          V          V          V          V          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          V          V          V          *          V          V          V          V       
+
+  00:02
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          *          V          V          V          V       
+ worker1  V          V          V          *          V          V          V          V          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          V          V          V          *          V          V          V          V       
+
+  00:02
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          V          V       
+ worker1  V          V          V          *          V          V          V          V          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          V          V          V          *          V          V          V          V       
+
+  00:02
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          V          V       
+ worker1  V          V          V          *          V          V          V          V          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          V          V          V          V          V          V          V          V       
+
+  00:03
+[info] Context:0/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          V          V       
+ worker1  V          V          V          V          V          V          V          V          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          V          V          V          V          V          V          V          V       
+
+  00:03
+
+
+[info] Context:1/2 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0                                                                                                  
+ worker1                                                                                                  
+ worker2                                                                                                  
+ worker3                                                                                                  
+
+  00:03
+[info] Context:1/2 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0                                                                                                  
+ worker1                                                                                                  
+ worker2                                                                                                  
+ worker3  *          *          *          *          *          *          *          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0                                                                                                  
+ worker1                                                                                                  
+ worker2  *          *          *          *          *          *          *          *          V       
+ worker3  *          *          *          *          *          *          *          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0                                                                                                  
+ worker1                                                                                                  
+ worker2  *          *          *          *          *          *          *          *          V       
+ worker3  *          *          *          *          *          *          *          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1                                                                                                  
+ worker2  *          *          *          *          *          *          *          *          V       
+ worker3  *          *          *          *          *          *          *          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1                                                                                                  
+ worker2  *          *          *          *          *          *          *          *          V       
+ worker3  *          *          *          *          *          *          *          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1                                                                                                  
+ worker2  *          *          *          *          *          *          *          *          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1                                                                                                  
+ worker2  *          *          *          *          *          *          *          *          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1                                                                                                  
+ worker2  *          *          *          *          *          *          *          *          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1                                                                                                  
+ worker2  *          *          *          *          *          *          *          *          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1                                                                                                  
+ worker2  *          *          *          *          *          *          *          *          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1                                                                                                  
+ worker2  *          *          *          *          *          *          *          *          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1                                                                                                  
+ worker2  *          *          *          V          *          *          V          *          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1                                                                                                  
+ worker2  *          *          V          V          *          *          V          *          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          *          V          V          *          V       
+ worker1                                                                                                  
+ worker2  *          *          V          V          *          *          V          *          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1                                                                                                  
+ worker2  *          *          V          V          *          *          V          *          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1                                                                                                  
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1                                                                                                  
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1                                                                                                  
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1                                                                                                  
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1                                                                                                  
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1                                                                                                  
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1                                                                                                  
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1                                                                                                  
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1                                                                                                  
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1                                                                                                  
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1  V          V          *          *          *          *          *          V          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1  V          V          *          *          *          *          *          V          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1  V          V          V          V          V          V          V          V          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1  V          V          V          V          V          V          V          V          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1  V          V          V          V          V          V          V          V          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1  V          V          V          V          V          V          V          V          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1  V          V          V          V          V          V          V          V          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:10:57
+Etapa atual: gerando o HEF
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          *          V       
+ worker1  V          V          V          V          V          V          V          V          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:04
+[info] Context:1/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  V          V          V          V          V          V          V          V          V       
+ worker1  V          V          V          V          V          V          V          V          V       
+ worker2  V          V          V          V          V          V          V          V          V       
+ worker3  V          *          V          V          V          V          V          *          V       
+
+  00:05
+
+
+[info] Context:2/2 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0                                                                                                  
+ worker1                                                                                                  
+ worker2                                                                                                  
+ worker3                                                                                                  
+
+  00:06
+[info] Context:2/2 Iteration 0: Trying parallel splits...   
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0                                                                                                  
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2                                                                                                  
+ worker3                                                                                                  
+
+  00:06
+[info] Context:2/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2                                                                                                  
+ worker3                                                                                                  
+
+  00:06
+[info] Context:2/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2                                                                                                  
+ worker3                                                                                                  
+
+  00:06
+[info] Context:2/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          *          *          *          *          V       
+ worker2                                                                                                  
+ worker3  V          *          *          V          *          *          *          *          V       
+
+  00:06
+[info] Context:2/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          V          *          *          *          V       
+ worker2                                                                                                  
+ worker3  V          *          *          V          *          *          *          *          V       
+
+  00:06
+[info] Context:2/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          V          *          *          *          V       
+ worker2                                                                                                  
+ worker3  V          *          V          V          V          *          *          *          V       
+
+  00:06
+[info] Context:2/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          V          *          *          *          V       
+ worker2                                                                                                  
+ worker3  V          *          V          V          V          *          *          *          V       
+
+  00:06
+[info] Context:2/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          V          *          *          *          V       
+ worker2                                                                                                  
+ worker3  V          *          V          V          V          *          *          *          V       
+
+  00:06
+[info] Context:2/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          V          *          *          *          V       
+ worker2                                                                                                  
+ worker3  V          *          V          V          V          *          *          *          V       
+
+  00:06
+[info] Context:2/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          V          *          *          *          V       
+ worker2                                                                                                  
+ worker3  V          *          V          V          V          *          *          *          V       
+
+  00:06
+[info] Context:2/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          V          *          *          *          V       
+ worker2                                                                                                  
+ worker3  V          *          V          V          V          *          *          *          V       
+
+  00:06
+[info] Context:2/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          V          *          *          *          V       
+ worker2                                                                                                  
+ worker3  V          *          V          V          V          *          *          *          V       
+
+  00:06
+[info] Context:2/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          *          *          V          *          *          *          V       
+ worker2                                                                                                  
+ worker3  V          *          V          V          V          *          *          *          V       
+
+  00:06
+[info] Context:2/2 Iteration 4: Trying parallel mapping...  
+          cluster_0  cluster_1  cluster_2  cluster_3  cluster_4  cluster_5  cluster_6  cluster_7  prepost 
+ worker0  *          *          *          *          *          *          *          *          V       
+ worker1  *          *          V          *          V          *          *          *          V       
+ worker2                                                                                                  
+ worker3  V          *          V          V          V          *          *          *          V       
+
+  00:08
+
+[info] context_0 (context_0):
+Iterations: 4
+Reverts on cluster mapping: 0
+Reverts on inter-cluster connectivity: 0
+Reverts on pre-mapping validation: 0
+Reverts on split failed: 0
+[info] context_1 (context_1):
+Iterations: 4
+Reverts on cluster mapping: 0
+Reverts on inter-cluster connectivity: 0
+Reverts on pre-mapping validation: 0
+Reverts on split failed: 0
+[info] context_2 (context_2):
+Iterations: 4
+Reverts on cluster mapping: 0
+Reverts on inter-cluster connectivity: 0
+Reverts on pre-mapping validation: 1
+Reverts on split failed: 0
+[info] context_0 utilization: 
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | Cluster   | Control Utilization | Compute Utilization | Memory Utilization |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | cluster_0 | 100%                | 70,3%               | 56,3%              |
+[info] | cluster_1 | 43,8%               | 54,7%               | 42,2%              |
+[info] | cluster_2 | 37,5%               | 9,4%                | 34,4%              |
+[info] | cluster_3 | 25%                 | 9,4%                | 9,4%               |
+[info] | cluster_4 | 100%                | 59,4%               | 75,8%              |
+[info] | cluster_5 | 37,5%               | 12,5%               | 18%                |
+[info] | cluster_6 | 75%                 | 34,4%               | 42,2%              |
+[info] | cluster_7 | 62,5%               | 28,1%               | 33,6%              |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | Total     | 60,2%               | 34,8%               | 39%                |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] context_1 utilization: 
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | Cluster   | Control Utilization | Compute Utilization | Memory Utilization |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | cluster_0 | 87,5%               | 48,4%               | 47,7%              |
+[info] | cluster_1 | 68,8%               | 45,3%               | 38,3%              |
+[info] | cluster_2 | 68,8%               | 25%                 | 42,2%              |
+[info] | cluster_3 | 6,3%                | 1,6%                | 3,9%               |
+[info] | cluster_4 | 100%                | 43,8%               | 42,2%              |
+[info] | cluster_5 | 6,3%                | 4,7%                | 3,9%               |
+[info] | cluster_6 | 68,8%               | 23,4%               | 28,9%              |
+[info] | cluster_7 | 75%                 | 65,6%               | 43%                |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | Total     | 60,2%               | 32,2%               | 31,3%              |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] context_2 utilization: 
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | Cluster   | Control Utilization | Compute Utilization | Memory Utilization |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | cluster_2 | 100%                | 70,3%               | 61,7%              |
+[info] | cluster_4 | 62,5%               | 59,4%               | 35,2%              |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] | Total     | 20,3%               | 16,2%               | 12,1%              |
+[info] +-----------+---------------------+---------------------+--------------------+
+[info] Successful Mapping (allocation time: 5m 23s)
+[info] Compiling context_0...
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:11:03
+Etapa atual: gerando o HEF
+[info] Compiling context_1...
+[info] Compiling context_2...
+[info] Bandwidth of model inputs: 9.375 Mbps, outputs: 4.67834 Mbps (for a single frame)
+[info] Bandwidth of DDR buffers: 0.0 Mbps (for a single frame)
+[info] Bandwidth of inter context tensors: 22.6685 Mbps (for a single frame)
+[info] Building HEF...
+[info] Successful Compilation (compilation time: 5s)
+[warning] argument of type 'DefuseParams' is not iterable
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:11:08
+Etapa atual: gerando o HEF
+[34m[1mHailo:[0m export success ✅ 667.6s, saved as '/home/alesana/Desktop/pt_onnx_hef/models/best_hailo_model' (7.1 MB)
+
+Export complete (667.7s)
+Results saved to [1m/home/alesana/Desktop/pt_onnx_hef/models/best_hailo_model[0m
+Predict:         yolo predict task=detect model=/home/alesana/Desktop/pt_onnx_hef/models/best_hailo_model imgsz=640 
+Validate:        yolo val task=detect model=/home/alesana/Desktop/pt_onnx_hef/models/best_hailo_model imgsz=640  
+Visualize:       https://netron.app
+HEF criado para hailo8: /home/alesana/Desktop/pt_onnx_hef/output/robocar_master_yolo11n_hailo8_hailo_model/best.hef
+[███████████████████████░]  95% | etapa 6/6
+Tempo decorrido: 00:11:13
+Etapa atual: gerando o HEF
+
+[████████████████████████] 100% | etapa 6/6
+Tempo decorrido: 00:11:15
+Etapa atual: conversao concluida
+Termino: 2026-11-09T13:59:52-03:00
+Duracao: 00:11:15

@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.cache/
+.venv/
+venv/
+TRANSFERENCIA_CLAUDE_*/
+trocas/
+*.bundle
+.env
+.env.*
+!.env.example
+.ssh/
+*.pem
+*.key
+id_ed25519*
+id_rsa*
+.lgd-nfy0*
+
+# Local simulation output
+resultados/

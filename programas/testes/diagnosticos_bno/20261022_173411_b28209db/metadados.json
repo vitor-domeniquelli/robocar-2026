@@ -1,0 +1,24 @@
+{
+  "start": "2026-10-22T17:34:11.230074-03:00",
+  "simulated": false,
+  "source": {
+    "address": "0x28",
+    "device": "/dev/i2c-1",
+    "original": {
+      "mode": 0,
+      "power": 0,
+      "units": 128,
+      "page": 0
+    },
+    "choice": "Manter atual (sem escrita)",
+    "mode_changed_by_program": false
+  },
+  "source_sha256": "51b2a980de8e09fc85fad2524f0d272af4e1fe26c43e47bb5901ca7663cea220",
+  "interval_s": 0.05,
+  "pre_post_s": 5,
+  "cause_status": "NAO DETERMINADA",
+  "actuators": false,
+  "phase_is_operator_declaration": true,
+  "mag_flag_heuristic": "delta>max(8uT,25%referencia)",
+  "no_offset_access": true
+}

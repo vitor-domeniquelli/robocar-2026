@@ -1,0 +1,16 @@
+CAUSA: INCONCLUSIVA — correlacoes nao provam causa
+Amostras: 112
+Erros leitura: 0
+QuedasSYS: 0 | chegadas a0: 0
+Mudancas configuracao: 0
+Flags magneticas: 0 amostras (heuristica)
+Pi subtensao atual: 0 amostras
+
+LIMITES
+Campo magnetico varia naturalmente com posicao/orientacao; flag nao prova interferencia
+Sem medicao da alimentacao do BNO, corrente do motor ou sinais I2C
+get_throttled mede flags da Pi, nao a tensao do BNO; bit16 e historico desde boot
+Fase/estado da tracao sao declarados pelo operador, nao medidos
+Nao foram lidos/escritos offsets: nao demonstra perda ou persistencia deles
+Blocos I2C sequenciais; dados nao garantidamente simultaneos
+Snapshots emSYS0 sao guardados para diagnostico, nao orientacao validada para controle

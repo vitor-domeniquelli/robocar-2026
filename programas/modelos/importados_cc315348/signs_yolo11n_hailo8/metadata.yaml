@@ -1,0 +1,12 @@
+description: Imported signs_yolo11n; class names from companion PT
+hailo_arch: hailo8
+task: detect
+imgsz: [640, 640]
+nms: true
+names:
+  0: R-25a_esquerda
+  1: R-25b_direita
+  2: R-26_frente
+  3: R-3_sentido-proibido
+  4: R-4a_proibido-esquerda
+  5: R-4b_proibido-direita

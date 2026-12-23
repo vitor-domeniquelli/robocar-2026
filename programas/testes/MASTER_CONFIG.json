@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "config": {
+    "seguir_borda": true,
+    "confirmar_frames": 3,
+    "sumir_frames": 10,
+    "confianca": 0.6,
+    "confiancas_classes": {
+      "placas": {
+        "db34db25f866e333149646deb27900e67ef9666ebea04f31d95db95ca0456513": {
+          "0": 0.9,
+          "1": 0.9,
+          "2": 0.9,
+          "3": 0.9,
+          "4": 0.9,
+          "5": 0.9
+        }
+      },
+      "farol": {
+        "794a3e00d0da0efd3aa932ab1630b68ec3c886d3e6d7dbe5a95083c775645f0a": {
+          "0": 0.8,
+          "1": 0.8,
+          "2": 0.8
+        }
+      }
+    },
+    "areas_minimas_classes": {},
+    "larguras_minimas_classes": {
+      "placas": {
+        "db34db25f866e333149646deb27900e67ef9666ebea04f31d95db95ca0456513": {
+          "0": 60.0,
+          "1": 60.0,
+          "2": 60.0,
+          "3": 60.0,
+          "4": 60.0,
+          "5": 60.0
+        }
+      },
+      "farol": {
+        "794a3e00d0da0efd3aa932ab1630b68ec3c886d3e6d7dbe5a95083c775645f0a": {
+          "0": 10.0,
+          "1": 10.0,
+          "2": 10.0
+        }
+      }
+    },
+    "avanco_esquerda_m": 0.6,
+    "avanco_direita_m": 0.55,
+    "avanco_frente_m": 0.4,
+    "angulo_esquerda": 90.0,
+    "angulo_direita": 90.0,
+    "esterco_esquerda_us": 1932,
+    "esterco_direita_us": 1054,
+    "antecipacao_esquerda": 15.0,
+    "antecipacao_direita": 9.56,
+    "trim_us": 0,
+    "ganho_reta": 4.0,
+    "bno_retas": true,
+    "mm_por_pulso": 17.756828042029266,
+    "saida_m": 0.15,
+    "rearmar_m": 0.1,
+    "timeout_curva_s": 12.0,
+    "timeout_borda_s": 2.0,
+    "timeout_visao_s": 0.8,
+    "timeout_hall_s": 3.0,
+    "tempo_max_s": 180.0,
+    "distancia_max_m": 45.7,
+    "semaforos_percurso": true,
+    "teste_e_semaforo": false,
+    "teste_d_semaforo": true,
+    "operacao_semaforo": false,
+    "parar_sinalizacao": false,
+    "validar_tolerancia_curva": false,
+    "modo_competicao": true,
+    "proibido_esquerda": "FRENTE",
+    "proibido_direita": "FRENTE",
+    "proibido_frente": "PARAR"
+  },
+  "modelos": {
+    "placas": {
+      "caminho": "/home/alesana/Desktop/programas/modelos/importados_cc315348/signs_yolo11n_hailo8/signs_yolo11n_hailo8.hef",
+      "sha256": "db34db25f866e333149646deb27900e67ef9666ebea04f31d95db95ca0456513",
+      "mapa": {
+        "0": "ESQUERDA",
+        "1": "DIREITA",
+        "2": "FRENTE",
+        "3": "PROIBIDO_FRENTE",
+        "4": "PROIBIDO_ESQUERDA",
+        "5": "PROIBIDO_DIREITA"
+      }
+    },
+    "farol": {
+      "caminho": "/home/alesana/Desktop/programas/modelos/importados_cc315348/tl_yolo11n_hailo8/tl_yolo11n_hailo8.hef",
+      "sha256": "794a3e00d0da0efd3aa932ab1630b68ec3c886d3e6d7dbe5a95083c775645f0a",
+      "mapa": {
+        "0": "VERMELHO",
+        "1": "AMARELO",
+        "2": "VERDE"
+      }
+    }
+  }
+}

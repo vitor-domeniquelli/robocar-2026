@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -u
+export LANG=C LC_ALL=C
+
+PROFILE="${PROFILE:-embarcados-IoT}"
+IFACE="${IFACE:-wlan0}"
+
+command -v nmcli >/dev/null 2>&1 || exit 20
+STATE="$(nmcli -g GENERAL.STATE device show "${IFACE}" 2>/dev/null || true)"
+case "${STATE}" in
+    100\ *) exit 0 ;;
+esac
+
+# Não derruba uma conexão existente. Somente quando desconectada, reabilita o
+# rádio e solicita a subida do perfil que já contém as credenciais protegidas.
+nmcli radio wifi on >/dev/null 2>&1 || true
+nmcli connection up "${PROFILE}" ifname "${IFACE}"

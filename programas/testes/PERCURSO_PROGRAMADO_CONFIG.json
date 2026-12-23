@@ -1,0 +1,98 @@
+{
+  "schema": 3,
+  "velocidade_us": 1598,
+  "validar_tolerancia_reta": false,
+  "arquivo": {
+    "usar": false,
+    "caminho": ""
+  },
+  "aguardar_semaforo_verde": false,
+  "usar_stanley": false,
+  "salvo_em": "2026-12-05T11:27:50-03:00",
+  "etapas": [
+    {
+      "direcao": "FRENTE",
+      "valor": 350
+    },
+    {
+      "direcao": "ESQUERDA",
+      "valor": 90
+    },
+    {
+      "direcao": "FRENTE",
+      "valor": 200
+    },
+    {
+      "direcao": "ESQUERDA",
+      "valor": 90
+    },
+    {
+      "direcao": "FRENTE",
+      "valor": 310
+    },
+    {
+      "direcao": "DIREITA",
+      "valor": 90
+    },
+    {
+      "direcao": "FRENTE",
+      "valor": 510
+    },
+    {
+      "direcao": "DIREITA",
+      "valor": 90
+    },
+    {
+      "direcao": "FRENTE",
+      "valor": 100
+    },
+    {
+      "direcao": "ESQUERDA",
+      "valor": 45
+    },
+    {
+      "direcao": "VAZIO",
+      "valor": 1
+    },
+    {
+      "direcao": "VAZIO",
+      "valor": 1
+    },
+    {
+      "direcao": "VAZIO",
+      "valor": 1
+    },
+    {
+      "direcao": "VAZIO",
+      "valor": 1
+    },
+    {
+      "direcao": "VAZIO",
+      "valor": 1
+    },
+    {
+      "direcao": "VAZIO",
+      "valor": 1
+    },
+    {
+      "direcao": "VAZIO",
+      "valor": 1
+    },
+    {
+      "direcao": "VAZIO",
+      "valor": 1
+    },
+    {
+      "direcao": "VAZIO",
+      "valor": 1
+    },
+    {
+      "direcao": "VAZIO",
+      "valor": 1
+    }
+  ],
+  "ajustes": {
+    "antecipacao_reta_pulsos": 22,
+    "antecipacao_curva_graus": 8
+  }
+}

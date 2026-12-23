@@ -1,0 +1,348 @@
+{
+  "schema": 1,
+  "simulacao": false,
+  "atualizado_em": "2026-12-04T12:32:58.674487-03:00",
+  "valores": {
+    "trim_us": 0,
+    "ganho_reta": 4.0,
+    "mm_por_pulso": 17.756828042029266,
+    "esterco_esquerda_us": 1932,
+    "esterco_direita_us": 1054,
+    "parada_pulsos": 23,
+    "timeout_curva_s": 12.0,
+    "curva_ESQUERDA_90": 8.5,
+    "curva_DIREITA_90": 11.56
+  },
+  "origens": {
+    "trim_us": {
+      "programa": "migracao Auto/controlador comum",
+      "data": "2026-12-03T09:49:23.552659-03:00",
+      "condicoes": {
+        "origens_legadas": {
+          "trim_us": {
+            "programa": "padrao comum"
+          },
+          "ganho_reta": {
+            "arquivo": "AUTOCALIBRACAO_RESULTADOS.json",
+            "status": "PROPOSTO",
+            "data": "2026-12-02T19:38:46-03:00",
+            "sha256": "dc192e3271b6ec2f108509ec774cb12cc96ea5a530ea4420413744cb06f9b6ae",
+            "sessao": "0703eb966b9c420b84b62a2e8fdc013f",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          },
+          "mm_por_pulso": {
+            "programa": "padrao comum"
+          },
+          "esterco_esquerda_us": {
+            "programa": "padrao comum"
+          },
+          "esterco_direita_us": {
+            "programa": "padrao comum"
+          },
+          "parada_pulsos": {
+            "arquivo": "AUTOCALIBRACAO_AJUSTES_EXPERIMENTAIS.json",
+            "status": "EXPERIMENTAL",
+            "data": "2026-12-02T19:38:46-03:00",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          },
+          "curva_ESQUERDA_90": {
+            "arquivo": "AUTOCALIBRACAO_AJUSTES_EXPERIMENTAIS.json",
+            "status": "EXPERIMENTAL",
+            "data": "2026-12-02T19:38:46-03:00",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          },
+          "curva_DIREITA_90": {
+            "arquivo": "AUTOCALIBRACAO_AJUSTES_EXPERIMENTAIS.json",
+            "status": "EXPERIMENTAL",
+            "data": "2026-12-02T19:38:46-03:00",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          }
+        }
+      }
+    },
+    "ganho_reta": {
+      "programa": "migracao Auto/controlador comum",
+      "data": "2026-12-03T09:49:23.552659-03:00",
+      "condicoes": {
+        "origens_legadas": {
+          "trim_us": {
+            "programa": "padrao comum"
+          },
+          "ganho_reta": {
+            "arquivo": "AUTOCALIBRACAO_RESULTADOS.json",
+            "status": "PROPOSTO",
+            "data": "2026-12-02T19:38:46-03:00",
+            "sha256": "dc192e3271b6ec2f108509ec774cb12cc96ea5a530ea4420413744cb06f9b6ae",
+            "sessao": "0703eb966b9c420b84b62a2e8fdc013f",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          },
+          "mm_por_pulso": {
+            "programa": "padrao comum"
+          },
+          "esterco_esquerda_us": {
+            "programa": "padrao comum"
+          },
+          "esterco_direita_us": {
+            "programa": "padrao comum"
+          },
+          "parada_pulsos": {
+            "arquivo": "AUTOCALIBRACAO_AJUSTES_EXPERIMENTAIS.json",
+            "status": "EXPERIMENTAL",
+            "data": "2026-12-02T19:38:46-03:00",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          },
+          "curva_ESQUERDA_90": {
+            "arquivo": "AUTOCALIBRACAO_AJUSTES_EXPERIMENTAIS.json",
+            "status": "EXPERIMENTAL",
+            "data": "2026-12-02T19:38:46-03:00",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          },
+          "curva_DIREITA_90": {
+            "arquivo": "AUTOCALIBRACAO_AJUSTES_EXPERIMENTAIS.json",
+            "status": "EXPERIMENTAL",
+            "data": "2026-12-02T19:38:46-03:00",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          }
+        }
+      }
+    },
+    "mm_por_pulso": {
+      "programa": "Odometria/linha de comando",
+      "data": "2026-12-04T09:16:02.178202-03:00",
+      "condicoes": {}
+    },
+    "esterco_esquerda_us": {
+      "programa": "migracao Auto/controlador comum",
+      "data": "2026-12-03T09:49:23.552659-03:00",
+      "condicoes": {
+        "origens_legadas": {
+          "trim_us": {
+            "programa": "padrao comum"
+          },
+          "ganho_reta": {
+            "arquivo": "AUTOCALIBRACAO_RESULTADOS.json",
+            "status": "PROPOSTO",
+            "data": "2026-12-02T19:38:46-03:00",
+            "sha256": "dc192e3271b6ec2f108509ec774cb12cc96ea5a530ea4420413744cb06f9b6ae",
+            "sessao": "0703eb966b9c420b84b62a2e8fdc013f",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          },
+          "mm_por_pulso": {
+            "programa": "padrao comum"
+          },
+          "esterco_esquerda_us": {
+            "programa": "padrao comum"
+          },
+          "esterco_direita_us": {
+            "programa": "padrao comum"
+          },
+          "parada_pulsos": {
+            "arquivo": "AUTOCALIBRACAO_AJUSTES_EXPERIMENTAIS.json",
+            "status": "EXPERIMENTAL",
+            "data": "2026-12-02T19:38:46-03:00",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          },
+          "curva_ESQUERDA_90": {
+            "arquivo": "AUTOCALIBRACAO_AJUSTES_EXPERIMENTAIS.json",
+            "status": "EXPERIMENTAL",
+            "data": "2026-12-02T19:38:46-03:00",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          },
+          "curva_DIREITA_90": {
+            "arquivo": "AUTOCALIBRACAO_AJUSTES_EXPERIMENTAIS.json",
+            "status": "EXPERIMENTAL",
+            "data": "2026-12-02T19:38:46-03:00",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          }
+        }
+      }
+    },
+    "esterco_direita_us": {
+      "programa": "migracao Auto/controlador comum",
+      "data": "2026-12-03T09:49:23.552659-03:00",
+      "condicoes": {
+        "origens_legadas": {
+          "trim_us": {
+            "programa": "padrao comum"
+          },
+          "ganho_reta": {
+            "arquivo": "AUTOCALIBRACAO_RESULTADOS.json",
+            "status": "PROPOSTO",
+            "data": "2026-12-02T19:38:46-03:00",
+            "sha256": "dc192e3271b6ec2f108509ec774cb12cc96ea5a530ea4420413744cb06f9b6ae",
+            "sessao": "0703eb966b9c420b84b62a2e8fdc013f",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          },
+          "mm_por_pulso": {
+            "programa": "padrao comum"
+          },
+          "esterco_esquerda_us": {
+            "programa": "padrao comum"
+          },
+          "esterco_direita_us": {
+            "programa": "padrao comum"
+          },
+          "parada_pulsos": {
+            "arquivo": "AUTOCALIBRACAO_AJUSTES_EXPERIMENTAIS.json",
+            "status": "EXPERIMENTAL",
+            "data": "2026-12-02T19:38:46-03:00",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          },
+          "curva_ESQUERDA_90": {
+            "arquivo": "AUTOCALIBRACAO_AJUSTES_EXPERIMENTAIS.json",
+            "status": "EXPERIMENTAL",
+            "data": "2026-12-02T19:38:46-03:00",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          },
+          "curva_DIREITA_90": {
+            "arquivo": "AUTOCALIBRACAO_AJUSTES_EXPERIMENTAIS.json",
+            "status": "EXPERIMENTAL",
+            "data": "2026-12-02T19:38:46-03:00",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          }
+        }
+      }
+    },
+    "parada_pulsos": {
+      "programa": "Percurso Programado",
+      "data": "2026-12-04T12:32:58.674487-03:00",
+      "condicoes": {}
+    },
+    "timeout_curva_s": {
+      "programa": "migracao campos comuns",
+      "data": "2026-12-03T10:30:40.005030-03:00",
+      "condicoes": {}
+    },
+    "curva_ESQUERDA_90": {
+      "programa": "migracao Auto/controlador comum",
+      "data": "2026-12-03T09:49:23.552659-03:00",
+      "condicoes": {
+        "origens_legadas": {
+          "trim_us": {
+            "programa": "padrao comum"
+          },
+          "ganho_reta": {
+            "arquivo": "AUTOCALIBRACAO_RESULTADOS.json",
+            "status": "PROPOSTO",
+            "data": "2026-12-02T19:38:46-03:00",
+            "sha256": "dc192e3271b6ec2f108509ec774cb12cc96ea5a530ea4420413744cb06f9b6ae",
+            "sessao": "0703eb966b9c420b84b62a2e8fdc013f",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          },
+          "mm_por_pulso": {
+            "programa": "padrao comum"
+          },
+          "esterco_esquerda_us": {
+            "programa": "padrao comum"
+          },
+          "esterco_direita_us": {
+            "programa": "padrao comum"
+          },
+          "parada_pulsos": {
+            "arquivo": "AUTOCALIBRACAO_AJUSTES_EXPERIMENTAIS.json",
+            "status": "EXPERIMENTAL",
+            "data": "2026-12-02T19:38:46-03:00",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          },
+          "curva_ESQUERDA_90": {
+            "arquivo": "AUTOCALIBRACAO_AJUSTES_EXPERIMENTAIS.json",
+            "status": "EXPERIMENTAL",
+            "data": "2026-12-02T19:38:46-03:00",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          },
+          "curva_DIREITA_90": {
+            "arquivo": "AUTOCALIBRACAO_AJUSTES_EXPERIMENTAIS.json",
+            "status": "EXPERIMENTAL",
+            "data": "2026-12-02T19:38:46-03:00",
+            "condicoes": {
+              "angulo_graus": 90,
+              "distancia_m": 1,
+              "mm_por_pulso": 17.756828042029266
+            }
+          }
+        }
+      }
+    },
+    "curva_DIREITA_90": {
+      "programa": "MASTER",
+      "data": "2026-12-04T09:27:39.682689-03:00",
+      "condicoes": {}
+    }
+  }
+}

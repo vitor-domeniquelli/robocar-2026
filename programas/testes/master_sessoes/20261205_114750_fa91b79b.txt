@@ -1,0 +1,7 @@
+1 - 00:00.000 - START DADO — DIAGNOSTICO SEM MOTORES
+2 - 00:00.006 - PERCURSO LIBERADO — sem espera pelo verde
+3 - 00:00.028 - DETECTOU PLACA: ESQUERDA — ainda precisa confirmar 3 quadros
+4 - 00:00.091 - PLACA ACEITA / CONFIRMADA: ESQUERDA
+5 - 00:00.891 - PLACA SUMIU — 10 quadros; ESQUERDA
+6 - 00:00.891 - PAUSA ANTES DO AVANCO — ESQUERDA
+7 - 00:02.969 - SESSAO ENCERRADA — Teste diagnostico ESQUERDA concluido sem movimento; Sem atuacao PWM nesta sessao

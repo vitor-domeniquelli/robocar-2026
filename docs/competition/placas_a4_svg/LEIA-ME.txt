@@ -1,0 +1,32 @@
+PLACAS ROBOCAR RACE 2026 - CATEGORIA MASTER
+
+Fonte dimensional: Regulamento RoboCar Race 2026, secao 3.5.2, pagina PDF 14.
+Diametro oficial: 150,0 mm.
+
+Cada arquivo:
+- usa folha A4 de 210 x 297 mm;
+- contem uma placa circular de 150 mm, centralizada;
+- usa os contornos das imagens individuais incorporadas na Figura 8 do PDF;
+- separa as cores em objetos identificados como cor_branca, cor_preta e
+  cor_vermelha;
+- usa somente vetores, sem imagens raster e sem fontes externas.
+
+IMPRESSAO:
+1. Abra o SVG em programa que respeite dimensoes fisicas, como Inkscape.
+2. Selecione papel A4, orientacao retrato.
+3. Use escala 100% ou tamanho real.
+4. Desative "ajustar a pagina", "encolher" e margens automaticas.
+5. Depois de imprimir, confirme com regua: diametro externo = 150,0 mm.
+
+METODO:
+- pdfimages extrai diretamente as seis imagens incorporadas na pagina 14;
+- os pixels vermelhos e pretos sao segmentados e convertidos em caminhos SVG;
+- a primeira imagem e girada conforme a orientacao usada no proprio PDF;
+- o aro circular e suavizado, preservando a espessura medida na fonte;
+- o script reproduzivel e scripts/vetorizar_placas_pdf.py.
+
+Observacao epistemica: os simbolos e faixas agora derivam diretamente das
+imagens do PDF. Como as fontes incorporadas sao raster, a vetorizacao suaviza
+o serrilhado. O regulamento confirma 150,0 mm, mas nao fornece valores RGB/CMYK
+nem um arquivo vetorial oficial; portanto este material continua sendo uma
+vetorizacao fiel da figura publicada, nao o arquivo grafico original da comissao.

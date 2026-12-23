@@ -1,0 +1,21 @@
+1 - 00:00.000 - START DADO — MOVIMENTO REAL
+2 - 00:00.007 - PREPARANDO BNO / HALL IMOVEL
+3 - 00:00.202 - TRACAO MASTER: degrau +11; PWM 337/4096; 1645.5078125 us nominal
+4 - 00:03.328 - ARMANDO EM NEUTRO — previsto 5.0 s; movimento ainda nao liberado
+5 - 00:08.337 - ARMAMENTO CONCLUIDO
+6 - 00:08.337 - PERCURSO LIBERADO — sem espera pelo verde
+7 - 00:08.360 - POSICAO: fase ANDANDO; total Hall 0.0 cm; giro BNO 0.0 graus; tracao solicitada True
+8 - 00:08.886 - MOVIMENTO DETECTADO PELO HALL — total desde inicio da missao 35.5 cm
+9 - 00:09.106 - DETECTOU PLACA: ESQUERDA — ainda precisa confirmar 3 quadros
+10 - 00:09.385 - POSICAO: fase ANDANDO; total Hall 104.8 cm; giro BNO 0.0 graus; tracao solicitada True
+11 - 00:10.415 - POSICAO: fase ANDANDO; total Hall 261.0 cm; giro BNO 0.0 graus; tracao solicitada True
+12 - 00:11.425 - POSICAO: fase ANDANDO; total Hall 427.9 cm; giro BNO 0.0 graus; tracao solicitada True
+13 - 00:12.473 - POSICAO: fase ANDANDO; total Hall 758.2 cm; giro BNO 0.0 graus; tracao solicitada True
+14 - 00:13.492 - POSICAO: fase ANDANDO; total Hall 1179.1 cm; giro BNO 0.0 graus; tracao solicitada True
+15 - 00:14.521 - POSICAO: fase ANDANDO; total Hall 1614.1 cm; giro BNO 0.0 graus; tracao solicitada True
+16 - 00:15.538 - POSICAO: fase ANDANDO; total Hall 2072.2 cm; giro BNO 0.0 graus; tracao solicitada True
+17 - 00:16.582 - POSICAO: fase ANDANDO; total Hall 2500.2 cm; giro BNO 0.0 graus; tracao solicitada True
+18 - 00:17.602 - POSICAO: fase ANDANDO; total Hall 2942.3 cm; giro BNO 0.0 graus; tracao solicitada True
+19 - 00:18.626 - POSICAO: fase ANDANDO; total Hall 3425.3 cm; giro BNO 0.0 graus; tracao solicitada True
+20 - 00:19.654 - POSICAO: fase ANDANDO; total Hall 3899.4 cm; giro BNO 0.0 graus; tracao solicitada True
+21 - 00:19.840 - SESSAO ENCERRADA — Parada solicitada pelo operador; Comando de desabilitacao das saidas concluido

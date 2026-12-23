@@ -1,0 +1,11 @@
+{
+  "hef_sha256": "794a3e00d0da0efd3aa932ab1630b68ec3c886d3e6d7dbe5a95083c775645f0a",
+  "pt_sha256": "787db1eab25b4218bd75987d0d77a1e8e328d0ae64c85f6bdd36f0399466a8f7",
+  "names": {
+    "0": "semaforo_vermelho",
+    "1": "semaforo_amarelo",
+    "2": "semaforo_verde"
+  },
+  "origem": "C:\\Users\\marxuco\\Downloads\\tl_yolo11n_hailo8.hef",
+  "metadata_origin": "names extraidos passivamente de PT acompanhante de mesmo nome; sem manifesto de conversao HEF/PT fornecido"
+}
